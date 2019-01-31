@@ -1,22 +1,26 @@
 # PROBLEM DEFINITION
-## Prepare a list of design objective
+## Need Statement
+   In a cargo warehouse there is a need of sorting different packages based on shape and color.The warehouse manager is 
+   wishing to automate this process
+  
+## Questions such as
 
- Sl.No|Questions|Answers|category
+ Sl.No|Questions such as|Answers|category
 |-|-|-|-
-1|Whether it should be affordable?|it should be affordable|objectives
-2|On what basis marbles must be sorted?|color|objectives
-3|Whether the machine should be rugged in nature?|yes it should be|objectives
-4|Does the machine is safe to use for all age group of peoples in the factory?|safe to use|objectives
-5|What should be the minimum cost?|4000 Rs|constraints
-6|What should be the minimum size of the marbles?|2-3 cm|constraints
-7|What is the number of marbles it has to sort?|15 marbles|constraints
-8|How much color it must sense?|3 to 4|constraints
-9|How much hours it has to work for a day?|3 hrs|constraints
-10|Should it be an semiautomatic or automatic machine?|yes|function
-11|Whether it should be color sensitive or shape sensitive?|it sense color|function
-12|Does the machine has to count the marbles after segregation?|it has to count|function
-13|Does the machine has to store the marbles after segregation?|yes,it has to store|function
-
+1|Whether the machine should be affordable?|Yes,it should be affordable|Objectives
+2|What is the criteria for sorting the marbles?|Color|Objectives
+3|Whether the machine should be rugged in nature?|Yes,it should be|Objectives
+4|Does the machine is safe to use for all age group of peoples in the factory?|safe to use|Objectives
+5|What should be the minimum cost of the machine?|4000 Rs|Constraints
+6|What should be the minimum size of the marbles?|2-3 cm in diameter|Constraints
+7|What is the number of marbles it has to sort ?|15 marbles|Constraints
+8|How many colors should the machine sense?|3 to 4|Constraints
+9|How many hours should the machine work continously?|3 hours|Constraints
+10|Should it be an semi-automatic or automatic machine?|Semiautomatic|Function
+11|Whether it should be color sensitive or shape sensitive?|It should sense color|Function
+12|Does the machine has to count the marbles after segregation?|Yes,it has to count|Function
+13|Does the machine has to store the marbles after segregation?|Yes,it has to store|Function
+14|Does the machine has to indicate the process of completion?|Yes,it should|Function
 
 
 
@@ -25,61 +29,68 @@
 
 Observation and from Lit survey|requirements|
 |-|-
-Based on costing|4000 Rs|
+Based on cost of the machine|It should cost around 4000 Rs|
 Based on number of colors|3 to 4|
 Based on hours it has to work|at least 3 hours|
 
 ## Identify client's objectives.
-Prepare a list of design objectives.
+
+****1.1 Prepare a list of design objectives.****
 
 Sl.No|Objectives|
 |-|-
 01|Must be safe to use|
 02|Must be affordable|
 03|Must be easy to use|
-04|must be efficient|
+04|Must be rugged|
 
-Objective|Safety|Efficient|affordable|Easy to use|score|
+****1.2 Prioritize the identified design objectives****
+
+Objective|Safety| Easy to use|Cost Efficient|Rugged|score|
 |-|-|-|-|-|-
 Safety|***|1|1|1|3|
-efficient|0|***|0|1|1|
-Efficient|0|1|***|1|2|
-Easy to use|0|0|0|***|0
-### Rank the objectives(in decreasing order)
+Easy to use|0|***|0|1|1|
+Cost Efficient|0|1|***|1|2|
+Rugged|0|0|0|***|0
+
+## Rank the objectives(in decreasing order)
 
 1.Safety
 
-2.Affordable
+2.Cost efficient
 
-3.Efficient
+3.Easy to use
 
-4.Easy to use
+4.Rugged
 
-### Problem definition 
-Design a safe sorting machine which is affordable, efficient and easy to use for all the age grouped people who work in the factory.
+## Problem definition 
 
-### Identify constraints
+Design a sorting machine which should be safe,cost-efficient,easy to use and rugged in nature.
 
-1.Minimum size of marble
+****1.3 Identify constraints****
 
-2.Maximum color it has to sense
+1.The size of the marble should be around 2 to 3 cm in diameter.
 
-3.Minimum cost required
+2.The machine should be able to work for atleast 3 hours continously. 
 
-### Problem definition
-Design a sorting machine which is affordable, efficient and easy to use for all the age grouped people who work in the factory. It has to store 2-3 cm sized marbles ans has to sense 3-4 colors and it's cost should not increase 4000 Rs. 
+3.The machine should be able to sense atleast 3-4 colors.
 
-### Establish function
+4.Cost of the machine should not exceed 4000 Rs.
 
-1.Automatic indication
+### Revised Problem definition
 
-2.Counting of marbles
+Design a sorting machine which is safe,cost-efficient,easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. 
 
-3.Segregate and stores the marble
+****1.4 Establish function****
 
-### Problem definition
-Design a sorting machine which is  safe to use, affordable and efficient and easy to use for all the age grouped people who work in the factory and which can store 2-3 cm diameter sized marbles and has to sense 3-4 colors and it's cost should not be more than 4000 Rs. machine must be automatic and has to segregate according to the marble color and count the number of marbles after segregation.  
+1.It should indicate the process of completion after each segregation.
 
+2.It should store the marbles after after sorting them.
+ 
+3.It should count the number of marbles pertaining to each color after storing.
 
+### Revised Problem definition
+
+Design a sorting machine which is safe,cost-efficient,easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. It should indicate the process of completion after each segregation and store them accordingly.Lastly,it should be able to count the number of marbles pertaining to each color after storing them. 
 
 
