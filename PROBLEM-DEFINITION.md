@@ -1,21 +1,21 @@
 # PROBLEM DEFINITION
 ## Prepare a list of design objective
 
- Questions|Answers|category
-|-|-|-
-1.Whether it should be affordable?|it should be affordable|objectives
-2.On what basis marbles must be sorted?|color|objectives
-3.Whether the machine should be rugged in nature|yes it should be|objectives
-4.Does the machine is safe to use for all age group of peoples in the factory |safe to use|objectives
-5.What should be the minimum cost?|4000 Rs|constraints
-6.What should be the minimum size of the marbles?|2-3 cm|constraints
-7.What is the number of marbles it has to sort?|15 marbles|constraints
-8.How much color it must sense?|3 to 4|constraints
-9.How much hours it has to work for a day?|3 hrs|constraints
-10.Should it be an semiautomatic or automatic machine?|yes|function
-11.Whether it should be color sensitive or shape sensitive?|it sense color|function
-12.Does the machine has to count the marbles after segregation?|it has to count|function
-13.Does the machine has to store the marbles after segregation?|yes,it has to store|function
+ Sl.No|Questions|Answers|category
+|-|-|-|-
+1|Whether it should be affordable?|it should be affordable|objectives
+2|On what basis marbles must be sorted?|color|objectives
+3|Whether the machine should be rugged in nature|yes it should be|objectives
+4|Does the machine is safe to use for all age group of peoples in the factory |safe to use|objectives
+5|What should be the minimum cost?|4000 Rs|constraints
+6|What should be the minimum size of the marbles?|2-3 cm|constraints
+7|What is the number of marbles it has to sort?|15 marbles|constraints
+8|How much color it must sense?|3 to 4|constraints
+9|How much hours it has to work for a day?|3 hrs|constraints
+10|Should it be an semiautomatic or automatic machine?|yes|function
+11|Whether it should be color sensitive or shape sensitive?|it sense color|function
+12|Does the machine has to count the marbles after segregation?|it has to count|function
+13|Does the machine has to store the marbles after segregation?|yes,it has to store|function
 
 
 
