@@ -67,7 +67,7 @@ Design a safe sorting machine which is affordable, efficient and easy to use for
 3.Minimum cost required
 
 ### Problem definition
-Design a safe sorting machine which is affordable, efficient and easy to use for all the age grouped people who work in the factory. It has to store 2-3 cm sized marbles ans has to sense 3-4 colors and it's cost should not increase 4000 Rs. 
+Design a sorting machine which is affordable, efficient and easy to use for all the age grouped people who work in the factory. It has to store 2-3 cm sized marbles ans has to sense 3-4 colors and it's cost should not increase 4000 Rs. 
 
 ### Establish function
 
@@ -78,7 +78,7 @@ Design a safe sorting machine which is affordable, efficient and easy to use for
 3.Segregate and stores the marble
 
 ### Problem definition
-Design a sorting machine which is  safe to use, affordable and efficient and easy to use for all the age grouped people who work in the factory and which can store 2-3 cm diameter sized marbles and has to sense 3-4 colors and it's cost should not increase 4000 Rs. machine must automatic and has to segregate and count the number of marbles after segregation.  
+Design a sorting machine which is  safe to use, affordable and efficient and easy to use for all the age grouped people who work in the factory and which can store 2-3 cm diameter sized marbles and has to sense 3-4 colors and it's cost should not be more than 4000 Rs. machine must be automatic and has to segregate according to the marble color and count the number of marbles after segregation.  
 
 
 
