@@ -4,9 +4,8 @@ CDS Manufacturing designs and builds sorting machines and automatic inspection m
 
 Whether it be automatic length inspection, diameter inspection, feature presence, mixed parts, brass insert inspection, dowel pin inspection, thread inspection, foreign materials, counter bore depth, or any other quality problem, our experienced team, drawing upon knowledge of past applications, imagination, and cutting edge technology has a solution for your unique automatic inspection and automatic sorting application. Our in house inspection and sorting machinery can be configured for many unique applications.
 
-
-
 ## Existing solutions to the problem
+
 * Physical sorting
 * Grain sorting
 * Magical marble sorting
@@ -14,9 +13,11 @@ Whether it be automatic length inspection, diameter inspection, feature presence
 * Coin sorting
 
 ## DIY projects
-* Waste sorting machine
-* Automatic coin sorting machine
-* Magical marble sorting
+
+* Waste sorting machine[a]
+* Automatic coin sorting machine[b]
+* Magical marble sorting machine[c]
+* Color sorting machine[d]
 
 ## Components and Sub-Components
 SL.NO|Electronics|Mechanical
@@ -28,50 +29,67 @@ SL.NO|Electronics|Mechanical
 5|Battery|
 
 ## Mechanisms/Working principle of the components
-1.Arduino
+
+****1.Arduino****
 * Arduino is an open source hardware and software company,project and user community that designs and manufactures single board microcontrollers for building digital devices and interactive objects that can sense and control objects in the physical and digital world
 
 [1]![](https://user-images.githubusercontent.com/46948960/51963221-e05f3980-2488-11e9-8615-abd4b31ef207.jpg)
  
 
-2.Sensor
-* The colours within the scanned colour range are then detected. Scan function Colour sensors operate according to the energetic reflection principle, whereby the partial spectra of red, green and blue are evaluated separately. ... The switching output is activated if the colour values are within the defined tolerance range.
+****2.Color Sensor****
+* The colors within the scanned colour range are then detected. Scan function Colour sensors operate according to the energetic reflection principle, whereby the partial spectra of red, green and blue are evaluated separately. ... The switching output is activated if the colour values are within the defined tolerance range.
 
 [2]![download 2](https://user-images.githubusercontent.com/46948960/51990680-8f266880-24cf-11e9-9a28-7fca0cd5f331.jpg)
 
-3.Servo Motors
+****3.Servo Motors****
 * A servo consisits of a motor(DC or AC),a potentiometer,gear assembly and a controlling circuit.
 * A servo motor is an electrical device which can push or rotate an object with precision.
 
 [3]![download 1](https://user-images.githubusercontent.com/46948960/51990656-86ce2d80-24cf-11e9-9ff8-d9cb7341029a.jpg)
 
-4.Actuators
+****4.Actuators****
 * An actuator is a motor that converts energy into torque which than moves or controls a mechanism or a sysytem into which it has been incorporated.
 * An actuator typically runs on electirc or pressure.
 
 [4]![download](https://user-images.githubusercontent.com/46948960/51993918-c0099c00-24d5-11e9-8f07-7351aa4f0b86.jpg)
 
-5.Battery
+****5.Battery****
 * A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode.
 
 [5]![download 3](https://user-images.githubusercontent.com/46948960/51992074-5fc52b00-24d2-11e9-89b9-83f0ee42b594.jpg)
 
-6.Breadboard
+****6.Breadboard****
 * A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
 
-## references
+[6]![download 5](https://user-images.githubusercontent.com/46948960/52073604-ed297d80-25ad-11e9-8970-4f88180f9f11.jpg)
+
+## References
+
+* [a].https://youtu.be/_NMhaHlva90
+* [b].https://youtu.be/3WaSKs4ajwY
+* [c].https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+* [d].https://youtu.be/pEQDG7iNwKY
 * 1.https://reference.wolfram.com/language/ref/device/Arduino.html
 * 2.https://www.robotshop.com/ca/en/tcs3200-color-sensor-module.html
 * 3.https://www.amazon.in/Robodo-Electronics-Tower-Micro-Servo/dp/B00MTFFAE0
 * 4.https://www.robotshop.com/community/tutorials/show/basics-how-do-i-choose-an-actuator
 * 5.https://www.toolstation.com/duracell-plus-power-battery/p43934
 * 6.https://www.adafruit.com/product/64
-* https://youtu.be/pEQDG7iNwKY
 * https://youtu.be/hgYiugESh6Y
 * https://youtu.be/yGY-M5qWnqQ
 * https://youtu.be/w8j7vk2K2L0
 * https://youtu.be/DJilHknCstA
-* https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
 * https://www.instructables.com/howto/Sorting+machine/
+* https://en.m.wikipedia.org/wiki/Colour_sorter
+
+## Images
+
+![download 6](https://user-images.githubusercontent.com/46948960/52073765-59a47c80-25ae-11e9-8864-08caa4dcea52.jpg)
+
+![download 7](https://user-images.githubusercontent.com/46948960/52073773-61642100-25ae-11e9-9866-082e3cada66e.jpg)
+
+![download 8](https://user-images.githubusercontent.com/46948960/52073798-6f19a680-25ae-11e9-8625-13b9e4e24559.jpg)
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2yL2APBSiuzGS0Gk3IuNG1NidudLEUfZwNkwjTwqayper0F-)
+
 ![](https://www.blogcdn.com/www.engadget.com/media/2012/12/mm-lego-machine-1355174100.jpg)
