@@ -34,9 +34,13 @@ Affordable|0|***|1|1
 Efficient|0|0|***|1
 Easy to use|0|0|0|***
 ### Rank the objectives
+
 1.Safety
+
 2.Affordable
+
 3.Efficient
+
 4.Easy to use
 
 ### Problem definition 
@@ -44,8 +48,11 @@ Easy to use|0|0|0|***
 
 
 ### Identify constraints
+
 1.Minimum size of marble
+
 2.Maximum color it has to sense
+
 3.Minimum cost required
 
 ### Problem definition
@@ -55,11 +62,14 @@ Easy to use|0|0|0|***
 
 
 ### Establish function
+
 1.Automatic indication
+
 2.Counting of marbles
+
 3.Segregate and stores the marble
 
-### Problem defination
+### Problem definition
 
 
 
