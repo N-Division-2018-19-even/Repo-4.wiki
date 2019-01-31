@@ -44,7 +44,7 @@ Easy to use|0|0|0|***
 4.Easy to use
 
 ### Problem definition 
-Design a sorting machine which is safe to use,affordable and efficient and easy to use for all the age groped people who work in the factory.
+Design a safe sorting machine which is affordable, efficient and easy to use for all the age grouped people who work in the factory.
 
 ### Identify constraints
 
@@ -55,7 +55,7 @@ Design a sorting machine which is safe to use,affordable and efficient and easy 
 3.Minimum cost required
 
 ### Problem definition
-Design a sorting machine which can store 2-3cm sized marbles and can sense 3-4 colors of marble and segregate them and the cost of the sorting machine must be below 4000 which should be safe and easy to use and must be efficient enough.  
+Design a safe sorting machine which is affordable, efficient and easy to use for all the age grouped people who work in the factory. It has to store 2-3 cm sized marbles ans has to sense 3-4 colors and it's cost should not increase 4000 Rs. 
 
 ### Establish function
 
@@ -66,7 +66,7 @@ Design a sorting machine which can store 2-3cm sized marbles and can sense 3-4 c
 3.Segregate and stores the marble
 
 ### Problem definition
-Design a sorting machine which is  safe to use,affordable and efficient and easy to use for all the age groped people who work in the factory and which can store 2-3cm sized marbles and can sense 3-4 colors of marble and segregate them and the cost of the sorting machine must be below 4000 which should be safe and easy to use and must be efficient enough and count the marbles present in the machine and segregate based on colors and store the marbles based on colors and which automatically indicates the competition of the segregation of marbles based on colors.   
+Design a sorting machine which is  safe to use, affordable and efficient and easy to use for all the age grouped people who work in the factory and which can store 2-3 cm sized marbles and has to sense 3-4 colors and it's cost should not increase 4000 Rs. machine must automatic and has to segregate and count the number of marbles after segregation.  
 
 
 
