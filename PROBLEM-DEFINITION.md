@@ -4,7 +4,7 @@
  Questions|Answers|category
 |-|-|-
 What should be the minimum cost?|4000 Rs|constraints
-what should be the minimum size of the marbles?|-|constraints
+what should be the minimum size of the marbles?|2-3cm|constraints
 On what basis marbles must be sorted?|color|objectives
 How much color it must sense?|3 to 4|constraints
 How much hours it has to work for a day?|3 hrs|constraints
@@ -26,7 +26,6 @@ Observation and from Lit survey|requirements|
 Based on costing|4000 Rs|
 Based on number of colors|3 to 4|
 Based on hours it has to work|at least 3 hours|
-
 
 Objective|Safety|Affordable|Efficient|Easy to use
 -|-|-|-|-
