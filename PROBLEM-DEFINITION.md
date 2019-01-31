@@ -3,19 +3,19 @@
 
  Questions|Answers|category
 |-|-|-
-What should be the minimum cost?|4000 Rs|constraints
-what should be the minimum size of the marbles?|2-3cm|constraints
-On what basis marbles must be sorted?|color|objectives
-How much color it must sense?|3 to 4|constraints
-How much hours it has to work for a###  day?|3 hrs|constraints
-Should it be an semiautomatic or automatic machine?|yes|function
-whether it should be color sensitive or shape sensitive?|it sense color|function|
-what is the number of marbles it has to sort?|15 marbles|constraints|
--|safe to use|objectives
-Does the machine has to count the marbles after segregation?|it has to count|function|
-Does the machine has to store the marbles after segregation?|yes,it has to store|function|
--|-|objectives|
-whether it should be affordable?|it should be affordable|objectives|
+1.What should be the minimum cost?|4000 Rs|constraints
+2.What should be the minimum size of the marbles?|2-3cm|constraints
+3.On what basis marbles must be sorted?|color|objectives
+4.How much color it must sense?|3 to 4|constraints
+5.How much hours it has to work for a###  day?|3 hrs|constraints
+6.Should it be an semiautomatic or automatic machine?|yes|function
+7.Whether it should be color sensitive or shape sensitive?|it sense color|function|
+8.What is the number of marbles it has to sort?|15 marbles|constraints|
+9.-|safe to use|objectives
+10.Does the machine has to count the marbles after segregation?|it has to count|function|
+11.Does the machine has to store the marbles after segregation?|yes,it has to store|function|
+12.-|-|objectives|
+13.Whether it should be affordable?|it should be affordable|objectives|
 
 
 Obtain the information through basic survey and customer interaction and arrived at requirements.
