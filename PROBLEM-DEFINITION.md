@@ -4,21 +4,21 @@
  Questions|Answers|category
 |-|-|-
 1.What should be the minimum cost?|4000 Rs|constraints
-2.What should be the minimum size of the marbles?|2-3cm|constraints
+2.What should be the minimum size of the marbles?|2-3 cm|constraints
 3.On what basis marbles must be sorted?|color|objectives
 4.How much color it must sense?|3 to 4|constraints
-5.How much hours it has to work for a###  day?|3 hrs|constraints
+5.How much hours it has to work for a day?|3 hrs|constraints
 6.Should it be an semiautomatic or automatic machine?|yes|function
-7.Whether it should be color sensitive or shape sensitive?|it sense color|function|
-8.What is the number of marbles it has to sort?|15 marbles|constraints|
-9.-|safe to use|objectives
-10.Does the machine has to count the marbles after segregation?|it has to count|function|
-11.Does the machine has to store the marbles after segregation?|yes,it has to store|function|
-12.-|-|objectives|
-13.Whether it should be affordable?|it should be affordable|objectives|
+7.Whether it should be color sensitive or shape sensitive?|it sense color|function
+8.What is the number of marbles it has to sort?|15 marbles|constraints
+9.Does the machine is safe to use for all age group of peoples in the factory |safe to use|objectives
+10.Does the machine has to count the marbles after segregation?|it has to count|function
+11.Does the machine has to store the marbles after segregation?|yes,it has to store|function
+12.Whether the machine should be rugged in nature|yes it should be|objectives
+13.Whether it should be affordable?|it should be affordable|objectives
 
 
-Obtain the information through basic survey and customer interaction and arrived at requirements.
+### Obtain the information through basic survey and customer interaction and arrived at requirements.
 
 
 Observation and from Lit survey|requirements|
