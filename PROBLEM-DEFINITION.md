@@ -1,6 +1,6 @@
 # PROBLEM DEFINITION
 ## Prepare a list of design objective
-##
+
  Questions|Answers|category
 |-|-|-
 What should be the minimum cost?|4000 Rs|constraints
@@ -46,7 +46,7 @@ Easy to use|0|0|0|***
 ### Identify constraints
 1.Minimum size of marble
 2.Maximum color it has to sense
-3.Minimum cost of 
+3.Minimum cost required
 
 ### Problem definition
 
@@ -55,7 +55,13 @@ Easy to use|0|0|0|***
 
 
 ### Establish function
-1.
+1.Automatic indication
+2.Counting of marbles
+3.Segregate and stores the marble
+
+### Problem defination
+
+
 
 
 
