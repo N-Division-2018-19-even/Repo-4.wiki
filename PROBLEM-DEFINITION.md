@@ -29,6 +29,16 @@ Based on costing|4000 Rs|
 Based on number of colors|3 to 4|
 Based on hours it has to work|at least 3 hours|
 
+## Identify client's objectives.
+Prepare a list of design objectives.
+
+Sl.No|Objectives|
+|-|-
+01|Must be safe to use|
+02|Must be affordable|
+03|Must be easy to use|
+04|must be efficient|
+
 Objective|Safety|Efficient|affordable|Easy to use|score|
 |-|-|-|-|-|-
 Safety|***|1|1|1|3|
