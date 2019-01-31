@@ -60,6 +60,18 @@ SL.NO|Electronics|Mechanical
 * A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
 
 ## references
-
+* 1.https://reference.wolfram.com/language/ref/device/Arduino.html
+* 2.https://www.robotshop.com/ca/en/tcs3200-color-sensor-module.html
+* 3.https://www.amazon.in/Robodo-Electronics-Tower-Micro-Servo/dp/B00MTFFAE0
+* 4.https://www.robotshop.com/community/tutorials/show/basics-how-do-i-choose-an-actuator
+* 5.https://www.toolstation.com/duracell-plus-power-battery/p43934
+* 6.https://www.adafruit.com/product/64
+* https://youtu.be/pEQDG7iNwKY
+* https://youtu.be/hgYiugESh6Y
+* https://youtu.be/yGY-M5qWnqQ
+* https://youtu.be/w8j7vk2K2L0
+* https://youtu.be/DJilHknCstA
+* https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+* https://www.instructables.com/howto/Sorting+machine/
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2yL2APBSiuzGS0Gk3IuNG1NidudLEUfZwNkwjTwqayper0F-)
 ![](https://www.blogcdn.com/www.engadget.com/media/2012/12/mm-lego-machine-1355174100.jpg)
