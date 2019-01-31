@@ -7,7 +7,7 @@ What should be the minimum cost?|4000 Rs|constraints
 what should be the minimum size of the marbles?|2-3cm|constraints
 On what basis marbles must be sorted?|color|objectives
 How much color it must sense?|3 to 4|constraints
-How much hours it has to work for a day?|3 hrs|constraints
+How much hours it has to work for a###  day?|3 hrs|constraints
 Should it be an semiautomatic or automatic machine?|yes|function
 whether it should be color sensitive or shape sensitive?|it sense color|function|
 what is the number of marbles it has to sort?|15 marbles|constraints|
@@ -45,6 +45,16 @@ Easy to use|0|0|0|***
 
 ### Identify constraints
 1.Minimum size of marble
-2.Maximum colour it has to sense
+2.Maximum color it has to sense
 3.Minimum cost of 
+
+### Problem definition
+
+
+
+
+
+### Establish function
+
+
 
