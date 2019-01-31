@@ -5,5 +5,5 @@ CDS Manufacturing designs and builds sorting machines and automatic inspection m
 Whether it be automatic length inspection, diameter inspection, feature presence, mixed parts, brass insert inspection, dowel pin inspection, thread inspection, foreign materials, counter bore depth, or any other quality problem, our experienced team, drawing upon knowledge of past applications, imagination, and cutting edge technology has a solution for your unique automatic inspection and automatic sorting application. Our in house inspection and sorting machinery can be configured for many unique applications.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2yL2APBSiuzGS0Gk3IuNG1NidudLEUfZwNkwjTwqayper0F-)
-### prepare a list of design objective
+
 
