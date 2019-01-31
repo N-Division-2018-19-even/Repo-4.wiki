@@ -29,13 +29,13 @@ Based on costing|4000 Rs|
 Based on number of colors|3 to 4|
 Based on hours it has to work|at least 3 hours|
 
-Objective|Safety|Affordable|Efficient|Easy to use
--|-|-|-|-
-Safety|***|0|0|0
-Affordable|0|***|1|1
-Efficient|0|0|***|1
-Easy to use|0|0|0|***
-### Rank the objectives
+Objective|Safety|Efficient|affordable|Easy to use|score|
+|-|-|-|-|-|-
+Safety|***|1|1|1|3|
+efficient|0|***|0|1|1|
+Efficient|0|1|***|1|2|
+Easy to use|0|0|0|***|0
+### Rank the objectives(in decreasing order)
 
 1.Safety
 
