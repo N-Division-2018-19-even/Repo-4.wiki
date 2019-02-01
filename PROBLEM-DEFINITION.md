@@ -5,7 +5,7 @@
   
 ## Questions such as
 
- Sl.No|Questions such as|Answers|category
+ Sl.No|Questions such as|Answers|Category
 |-|-|-|-
 1|Whether the machine should be affordable?|Yes, it should be affordable|Objectives
 2|What is the criteria for sorting the marbles?|Color|Objectives
