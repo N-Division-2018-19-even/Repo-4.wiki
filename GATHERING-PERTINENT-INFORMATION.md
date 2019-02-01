@@ -23,7 +23,7 @@ Whether it be automatic length inspection, diameter inspection, feature presence
 SL.NO|Electronics|Mechanical
 -|-|-
 1|Arduino|Breadboard
-2|Colour Sensor|
+2|Color Sensor|
 3|Servo Motor|
 4|Actuator|
 5|Battery|
@@ -31,7 +31,7 @@ SL.NO|Electronics|Mechanical
 ## Mechanisms/Working principle of the components
 
 ****1.Arduino****
-* Arduino is an open source hardware and software company,project and user community that designs and manufactures single board microcontrollers for building digital devices and interactive objects that can sense and control objects in the physical and digital world
+* Arduino is an open source hardware and software company,project and user community that designs and manufactures single board microcontrollers for building digital devices and interactive objects that can sense and control objects in the physical and digital world.
 
 [1]![](https://user-images.githubusercontent.com/46948960/51963221-e05f3980-2488-11e9-8615-abd4b31ef207.jpg)
  
