@@ -87,11 +87,11 @@ Design a sorting machine which should be safe, cost-efficient, easy to use and r
 
 3.The machine should be able to sense at least 3-4 colors.
 
-4.Cost of the machine should not exceed 4000 Rs.
+4.The size of the machine must not exceed 50-60 cm.
 
 ### Revised Problem definition
 
-Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for at least 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. 
+Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for at least 3 hours continuously and sense 3-4 colors.The size of the machine must not exceed 50-60 cm.
 
 ****1.4 Establish function****
 
