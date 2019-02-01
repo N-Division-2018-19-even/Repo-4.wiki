@@ -84,12 +84,12 @@ SL.NO|Electronics|Mechanical
 
 ## Images
 
-![download 6](https://user-images.githubusercontent.com/46948960/52073765-59a47c80-25ae-11e9-8864-08caa4dcea52.jpg)
+[b]![download 6](https://user-images.githubusercontent.com/46948960/52073765-59a47c80-25ae-11e9-8864-08caa4dcea52.jpg)
 
-![download 7](https://user-images.githubusercontent.com/46948960/52073773-61642100-25ae-11e9-9866-082e3cada66e.jpg)
+[a]![download 7](https://user-images.githubusercontent.com/46948960/52073773-61642100-25ae-11e9-9866-082e3cada66e.jpg)
 
-![download 8](https://user-images.githubusercontent.com/46948960/52073798-6f19a680-25ae-11e9-8625-13b9e4e24559.jpg)
+[c]![download 8](https://user-images.githubusercontent.com/46948960/52073798-6f19a680-25ae-11e9-8625-13b9e4e24559.jpg)
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2yL2APBSiuzGS0Gk3IuNG1NidudLEUfZwNkwjTwqayper0F-)
+[d]![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2yL2APBSiuzGS0Gk3IuNG1NidudLEUfZwNkwjTwqayper0F-)
 
-![](https://www.blogcdn.com/www.engadget.com/media/2012/12/mm-lego-machine-1355174100.jpg)
+[d]![](https://www.blogcdn.com/www.engadget.com/media/2012/12/mm-lego-machine-1355174100.jpg)
