@@ -10,7 +10,7 @@
 1|Whether the machine should be affordable?|Yes, it should be affordable|Objectives
 2|What is the criteria for sorting the marbles?|Color|Objectives
 3|Whether the machine should be rugged in nature?|Yes, it should be|Objectives
-4|Does the machine is safe to use for all age group of peoples in the factory?|safe to use|Objectives
+4|Does the machine is safe to use for all age group peoples in the factory?|safe to use|Objectives
 5|What should be the minimum cost of the machine?|4000 Rs|Constraints
 6|What should be the minimum size of the marbles?|2-3 cm in diameter|Constraints
 7|What is the number of marbles it has to sort ?|15 marbles|Constraints
