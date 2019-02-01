@@ -37,7 +37,7 @@ SL.NO|Electronics|Mechanical
  
 
 ****2.Color Sensor****
-* The colors within the scanned colour range are then detected. Scan function Colour sensors operate according to the energetic reflection principle, whereby the partial spectra of red, green and blue are evaluated separately. ... The switching output is activated if the colour values are within the defined tolerance range.
+* The colors within the scanned color range are then detected. Scan function Color sensors operate according to the energetic reflection principle, whereby the partial spectra of red, green and blue are evaluated separately.The switching output is activated if the color values are within the defined tolerance range.
 
 [2]![download 2](https://user-images.githubusercontent.com/46948960/51990680-8f266880-24cf-11e9-9a28-7fca0cd5f331.jpg)
 
