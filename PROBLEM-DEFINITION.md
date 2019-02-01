@@ -2,7 +2,18 @@
 ## Need Statement
    In a cargo warehouse there is a need of sorting different packages based on shape and color.The warehouse manager is 
    wishing to automate this process
-  
+
+## Designers
+
+1. Vaishnavi Bannigol[1403]
+2. Vijayalaxmi Patil[1410]
+3. Winston Dcosta[1421]
+4. Mahadev Koroli[1424] 
+
+## Client
+
+Manikanta Pujar
+
 ## Questions such as
 
  Sl.No|Questions such as|Answers|Category
