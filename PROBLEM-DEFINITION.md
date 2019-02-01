@@ -18,7 +18,7 @@
 9|How many hours should the machine work continuously?|3 hours|Constraints
 10|Should it be an semi-automatic or automatic machine?|Semiautomatic|Function
 11|Whether it should be color sensitive or shape sensitive?|It should sense color|Function
-12|Does the machine has to count the marbles after segregation?|Yes,it has to count|Function
+12|Does the machine has to count and display the marbles after segregation?|Yes,it has to count|Function
 13|Does the machine has to store the marbles after segregation?|Yes,it has to store|Function
 14|Does the machine has to indicate the process of completion?|Yes,it should|Function
 
@@ -87,10 +87,10 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 2.It should store the marbles after after sorting them.
  
-3.It should count the number of marbles pertaining to each color after storing.
+3.It should count the number of marbles and display pertaining to each color after storing.
 
 ### Revised Problem definition
 
-Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. It should indicate the process of completion after each segregation and store them accordingly.Lastly,it should be able to count the number of marbles pertaining to each color after storing them. 
+Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. It should indicate the process of completion after each segregation and store them accordingly.Lastly,it should be able to count and display the number of marbles pertaining to each color after storing them. 
 
 
