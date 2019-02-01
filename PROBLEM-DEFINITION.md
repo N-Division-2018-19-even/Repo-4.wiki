@@ -65,7 +65,7 @@ Rugged|0|0|0|***|0
 
 ## Problem definition 
 
-Design a sorting machine which should be safe,cost-efficient,easy to use and rugged in nature.
+Design a sorting machine which should be safe, cost-efficient, easy to use and rugged in nature.
 
 ****1.3 Identify constraints****
 
@@ -79,7 +79,7 @@ Design a sorting machine which should be safe,cost-efficient,easy to use and rug
 
 ### Revised Problem definition
 
-Design a sorting machine which is safe,cost-efficient,easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. 
+Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. 
 
 ****1.4 Establish function****
 
@@ -91,6 +91,6 @@ Design a sorting machine which is safe,cost-efficient,easy to use and rugged in 
 
 ### Revised Problem definition
 
-Design a sorting machine which is safe,cost-efficient,easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. It should indicate the process of completion after each segregation and store them accordingly.Lastly,it should be able to count the number of marbles pertaining to each color after storing them. 
+Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. It should indicate the process of completion after each segregation and store them accordingly.Lastly,it should be able to count the number of marbles pertaining to each color after storing them. 
 
 
