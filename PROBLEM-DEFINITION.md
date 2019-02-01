@@ -51,10 +51,10 @@ Based on hours it has to work|at least 3 hours|
 
 Sl.No|Objectives|
 |-|-
-01|Must be safe to use|
-02|Must be affordable|
-03|Must be easy to use|
-04|Must be rugged|
+01|safe to use|
+02|affordable|
+03| easy to use|
+04|rugged|
 
 ****1.2 Prioritize the identified design objectives****
 
