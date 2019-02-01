@@ -23,7 +23,7 @@ Manikanta Pujar
 3|Whether the machine should be rugged in nature?|Yes, it should be|Objectives
 4|Does the machine is safe to use for all age group peoples in the factory?|safe to use|Objectives
 5|Does the machine should be easy to use?|Yes,it should be|objectives
-6|What should be the minimum cost of the machine?|4000 Rs|Constraints
+6|What should be the size of the machine?|-|Constraints
 7|What should be the minimum size of the marbles?|2-3 cm in diameter|Constraints
 8|How many marbles it has to sort ?|15 marbles|Constraints
 9|How many colors should the machine sense?|3 to 4|Constraints
