@@ -52,7 +52,7 @@ Based on hours it has to work|at least 3 hours|
 Sl.No|Objectives|
 |-|-
 01|safe to use|
-02|affordable|
+02|cost-efficient|
 03| easy to use|
 04|rugged|
 
@@ -99,10 +99,10 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 2.It should store the marbles after after sorting them.
  
-3.It should count the number of marbles and display pertaining to each color after storing.
+3.It should count the number of marbles pertaining to each color after storing.
 
 ### Revised Problem definition
 
-Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. It should indicate the process of completion after each segregation and store them accordingly.Lastly,it should be able to count and display the number of marbles pertaining to each color after storing them. 
+Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for atleast 3 hours continuously and sense 3-4 colors.The cost of the machine should not exceed Rs 4000. It should indicate the process of completion after each segregation and store them accordingly.Lastly,it should be able to count the number of marbles pertaining to each color after storing them. 
 
 
