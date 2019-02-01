@@ -22,7 +22,7 @@ Manikanta Pujar
 2|What is the criteria for sorting the marbles?|Color|Objectives
 3|Whether the machine should be rugged in nature?|Yes, it should be|Objectives
 4|Does the machine is safe to use for all age group peoples in the factory?|safe to use|Objectives
-5|Does the machine should be easy to use?|Yes,it should be|objectives
+5|Does the machine should be easy to use?|Yes,it should be|Objectives
 6|What should be the size of the machine?|50-60 cm|Constraints
 7|What should be the minimum size of the marbles?|2-3 cm in diameter|Constraints
 8|How many marbles it has to sort ?|15 marbles|Constraints
@@ -30,7 +30,7 @@ Manikanta Pujar
 10|How many hours should the machine work continuously?|3 hours|Constraints
 11|Should it be an semi-automatic or automatic machine?|Semiautomatic|Function
 12|Whether it should be color sensitive or shape sensitive?|It should sense color|Function
-13|Does the machine has to count and display the marbles after segregation?|Yes,it has to count|Function
+13|Does the machine has to count the number of marbles after segregation?|Yes,it has to count|Function
 14|Does the machine has to store the marbles after segregation?|Yes,it has to store|Function
 15|Does the machine has to indicate the process of completion?|Yes,it should|Function
 
