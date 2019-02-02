@@ -99,13 +99,13 @@ SL.NO|Electronics|Mechanical
 
 1.  "Using Atmel Studio for Arduino development". Megunolink.com. Archived from the original on 2013-01-28. Retrieved 2013-01-18.
 
-3. Jacek F. Gieras (22 January 2002). Permanent Magnet Motor Technology: Design and Applications, Second Edition,. CRC Press. pp. 283–. ISBN 978-0-8247-4394-9. Archived from the original on 13 May 2018.
+3.. Jacek F. Gieras (22 January 2002). Permanent Magnet Motor Technology: Design and Applications, Second Edition,. CRC Press. pp. 283–. ISBN 978-0-8247-4394-9. Archived from the original on 13 May 2018.
 
-4.RAIVO SELL Tallinn University of Technology, senior researcher, Ph.D. Department of Mechatronics raivo.sell@ttu.ee
+2.RAIVO SELL Tallinn University of Technology, senior researcher, Ph.D. Department of Mechatronics raivo.sell@ttu.ee
 
 MIKK LEINI TUT Robotics Club NPO, member of the board
 
-
+4. "About Actuators". www.thomasnet.com. Archived from the original on 2016-05-08. Retrieved 2016-04-26.
 
 5. Anderman, M., 1994. “Ni-Cd Battery for Aircraft; Battery Design and Charging Options’’. Proc. 9th Annu.
 Battery Conf. Appl. Adv., California State University, Long Beach, pp. 12–19.
