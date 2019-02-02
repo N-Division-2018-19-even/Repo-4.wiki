@@ -99,3 +99,6 @@ SL.NO|Electronics|Mechanical
 1. https://www.oreilly.com/library/view/arduino-a-technical/9781491934319/colophon01.html
    
    Author name: John M. Hughes
+
+
+2. "Using Atmel Studio for Arduino development". Megunolink.com. Archived from the original on 2013-01-28. Retrieved 2013-01-18.
