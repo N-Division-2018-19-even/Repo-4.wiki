@@ -102,5 +102,8 @@ SL.NO|Electronics|Mechanical
 
 4.Sclater, N., Mechanisms and Mechanical Devices Sourcebook, 4th Edition (2007), 25, McGraw-Hill
 
+5.https://www.sensopart.com/.../Colour-sensors_contrast-sensors_luminescence-sensors
+
+
 
 6.Jones, David. "EEVblog #568 - Solderless Breadboard Capacitance". EEVblog. Archived from the original on 21 January 2014. Retrieved 15 January 2014.
