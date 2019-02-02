@@ -99,3 +99,4 @@ SL.NO|Electronics|Mechanical
 1. "Using Atmel Studio for Arduino development". Megunolink.com. Archived from the original on 2013-01-28. Retrieved 2013-01-18.
 3.Jacek F. Gieras (22 January 2002). Permanent Magnet Motor Technology: Design and Applications, Second Edition,. CRC Press. pp. 283–. ISBN 978-0-8247-4394-9. Archived from the original on 13 May 2018.
 4.Sclater, N., Mechanisms and Mechanical Devices Sourcebook, 4th Edition (2007), 25, McGraw-Hill
+6.Jones, David. "EEVblog #568 - Solderless Breadboard Capacitance". EEVblog. Archived from the original on 21 January 2014. Retrieved 15 January 2014.
