@@ -123,7 +123,7 @@ Battery Conf. Appl. Adv., California State University, Long Beach, pp. 12–19.
 
 [14].https://youtu.be/pEQDG7iNwKY
 
-* https://youtu.be/DJilHknCstA
+[15] https://youtu.be/DJilHknCstA
 
 
 
