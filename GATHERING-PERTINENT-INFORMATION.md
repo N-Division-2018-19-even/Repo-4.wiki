@@ -115,16 +115,15 @@ Battery Conf. Appl. Adv., California State University, Long Beach, pp. 12–19.
 
 [10] COLOR SORTER Machine Working Principle and Recycling Sorting Machine Type Guide. article source Aaron Hou, 2010 at China
 
-* [a].https://youtu.be/_NMhaHlva90
-* [b].https://youtu.be/3WaSKs4ajwY
-* [c].https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
-* [d].https://youtu.be/pEQDG7iNwKY
-* 
-* https://youtu.be/hgYiugESh6Y
-* https://youtu.be/yGY-M5qWnqQ
-* https://youtu.be/w8j7vk2K2L0
+[11].https://youtu.be/_NMhaHlva90
+
+[12].https://youtu.be/3WaSKs4ajwY
+
+[13].https://youtu.be/vDt3tzTV01U
+
+[14].https://youtu.be/pEQDG7iNwKY
+
 * https://youtu.be/DJilHknCstA
-* https://www.instructables.com/howto/Sorting+machine/
-* https://en.m.wikipedia.org/wiki/Colour_sorter
+
 
 
