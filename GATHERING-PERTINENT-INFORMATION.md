@@ -8,16 +8,16 @@ Whether it be automatic length inspection, diameter inspection, feature presence
 
 * Physical sorting
 * Grain sorting
-* Magical marble sorting
+* letter sorting
 * Plastic sorting
 * Coin sorting
 
 ## DIY projects
 
-* Waste sorting machine
-* Automatic coin sorting machine[b]
-* Magical marble sorting machine[c]
-* Color sorting machine[d]
+* Waste sorting machine[11]
+* Automatic coin sorting machine[12]
+* Magical marble sorting machine[13]
+* Color sorting machine[14]
 
 ## Components and Sub-Components
 SL.NO|Electronics|Mechanical
@@ -77,32 +77,43 @@ fig.6 Breadboard [6]
 
 ## Images
 
-[b]![download 6](https://user-images.githubusercontent.com/46948960/52073765-59a47c80-25ae-11e9-8864-08caa4dcea52.jpg)
+![download 6](https://user-images.githubusercontent.com/46948960/52073765-59a47c80-25ae-11e9-8864-08caa4dcea52.jpg)
 
-[a]![download 7](https://user-images.githubusercontent.com/46948960/52073773-61642100-25ae-11e9-9866-082e3cada66e.jpg)
+fig.7 Coin Sorting Machine [7] 
 
-[c]![download 8](https://user-images.githubusercontent.com/46948960/52073798-6f19a680-25ae-11e9-8625-13b9e4e24559.jpg)
+![download 7](https://user-images.githubusercontent.com/46948960/52073773-61642100-25ae-11e9-9866-082e3cada66e.jpg)
 
-[d]![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2yL2APBSiuzGS0Gk3IuNG1NidudLEUfZwNkwjTwqayper0F-)
+fig.8 Waste Sorting Machine [8]
 
-[d]![](https://www.blogcdn.com/www.engadget.com/media/2012/12/mm-lego-machine-1355174100.jpg)
+![download 8](https://user-images.githubusercontent.com/46948960/52073798-6f19a680-25ae-11e9-8625-13b9e4e24559.jpg)
+
+fig.9 Magical Marble Sorting Machine [9]
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2yL2APBSiuzGS0Gk3IuNG1NidudLEUfZwNkwjTwqayper0F-)
+
+fig.10 Color Sorting Machine [10]
 
 ## References
 
-[1]. "Using Atmel Studio for Arduino development". Megunolink.com. Archived from the original on 2013-01-28. Retrieved 2013-01-18.
+[1] "Using Atmel Studio for Arduino development". Megunolink.com. Archived from the original on 2013-01-28. Retrieved 2013-01-18.
 
-[2]. RAIVO SELL Tallinn University of Technology, senior researcher, Ph.D. Department of Mechatronics raivo.sell@ttu.ee
+[2] RAIVO SELL Tallinn University of Technology, senior researcher, Ph.D. Department of Mechatronics raivo.sell@ttu.ee
 MIKK LEINI TUT Robotics Club NPO, member of the board
 
-[3]. Jacek F. Gieras (22 January 2002). Permanent Magnet Motor Technology: Design and Applications, Second Edition,. CRC Press. pp. 283–. ISBN 978-0-8247-4394-9. Archived from the original on 13 May 2018.
+[3] Jacek F. Gieras (22 January 2002). Permanent Magnet Motor Technology: Design and Applications, Second Edition,. CRC Press. pp. 283–. ISBN 978-0-8247-4394-9. Archived from the original on 13 May 2018.
 
-[4]. "About Actuators". www.thomasnet.com. Archived from the original on 2016-05-08. Retrieved 2016-04-26.
+[4] "About Actuators". www.thomasnet.com. Archived from the original on 2016-05-08. Retrieved 2016-04-26.
 
-[5]. Anderman, M., 1994. “Ni-Cd Battery for Aircraft; Battery Design and Charging Options’’. Proc. 9th Annu.
+[5] Anderman, M., 1994. “Ni-Cd Battery for Aircraft; Battery Design and Charging Options’’. Proc. 9th Annu.
 Battery Conf. Appl. Adv., California State University, Long Beach, pp. 12–19.
 
-[6]. Jones, David. "EEVblog #568 - Solderless Breadboard Capacitance". EEVblog. Archived from the original on 21 January 2014. Retrieved 15 January 2014.
+[6] Jones, David. "EEVblog #568 - Solderless Breadboard Capacitance". EEVblog. Archived from the original on 21 January 2014. Retrieved 15 January 2014.
 
+[7]"Counts and Wraps Coins Quickly and Easily", Popular Science, February 1919, page 68
+ 
+[8] Martin F. Lemann: Waste Management, 2008, p. 80, ISBN 9783039115143, Peter Lang
+
+[10] COLOR SORTER Machine Working Principle and Recycling Sorting Machine Type Guide. article source Aaron Hou, 2010 at China
 
 * [a].https://youtu.be/_NMhaHlva90
 * [b].https://youtu.be/3WaSKs4ajwY
