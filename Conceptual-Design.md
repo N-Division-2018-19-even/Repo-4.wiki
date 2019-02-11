@@ -10,19 +10,9 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 
 
-## Main Functions
+## Main Function
+![explo3](https://user-images.githubusercontent.com/46934086/52577883-161cfe80-2e49-11e9-9612-9342a928e674.PNG)
 
-1.Storing
-
-2.Coding and Sensing
-
-3.Sorting
-
-4.Counting
-
-## User Interaction-system
-
-### 1.Storing
 
 ![1](https://user-images.githubusercontent.com/46948960/52576828-e79e2400-2e46-11e9-8dde-fbf3b458ae46.PNG)
 
