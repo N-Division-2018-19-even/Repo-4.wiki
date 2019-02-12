@@ -47,7 +47,10 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 
 
-![fs](https://user-images.githubusercontent.com/46956616/52650214-d0773900-2f0f-11e9-9882-1b08c3257a5d.jpg)
+
+
+
+![hy](https://user-images.githubusercontent.com/46956616/52650655-ab36fa80-2f10-11e9-99c1-3c10af05b22e.jpg)
 
 
 	
