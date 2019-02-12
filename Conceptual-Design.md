@@ -5,6 +5,14 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 ## Black Box 
 
 <img width="595" alt="capture2" src="https://user-images.githubusercontent.com/46956616/52561689-21a8ff00-2e22-11e9-8631-cf4ff192303e.PNG">
+
+## Main Functions
+
+1. Storing
+2. Coding and Sensing
+3. Sorting
+4. Counting
+
 ## User Interaction-System Behaviour
 
 ### 1.Storing
@@ -13,7 +21,7 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 ### 2.Coding and Sensing
 
- ![2](https://user-images.githubusercontent.com/46948960/52622273-722a6600-2ecf-11e9-9351-eb33e79c42b5.PNG)
+![2](https://user-images.githubusercontent.com/46948960/52622273-722a6600-2ecf-11e9-9351-eb33e79c42b5.PNG)
 
 ### 3.Sorting
  
@@ -21,7 +29,8 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 ### 4.Counting
 
-![4](https://user-images.githubusercontent.com/46948960/52622288-7c4c6480-2ecf-11e9-933c-43584bac2daf.PNG))
+![4](https://user-images.githubusercontent.com/46948960/52622288-7c4c6480-2ecf-11e9-933c-43584bac2daf.PNG)
+
 
 
 
