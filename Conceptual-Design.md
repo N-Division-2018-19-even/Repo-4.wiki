@@ -32,7 +32,7 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 ![4](https://user-images.githubusercontent.com/46948960/52622288-7c4c6480-2ecf-11e9-933c-43584bac2daf.PNG)
 
-
+![Functional tree](https://user-images.githubusercontent.com/46930615/52628567-f1bf3180-2edd-11e9-9b9f-7dd83ff9737c.jpg)
 
 
 	
