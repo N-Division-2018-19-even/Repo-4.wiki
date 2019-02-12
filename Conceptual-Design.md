@@ -35,6 +35,4 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 
 
-
-
 	
