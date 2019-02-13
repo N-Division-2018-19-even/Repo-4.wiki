@@ -50,17 +50,10 @@ Storing|Box|Shelf|Bowl|Lanes|
 Coding and Sensing| RGB color|OEM|
 Sorting|
 Counting|Manual counting|LED display
-      
-  
-![ttt](https://user-images.githubusercontent.com/46956616/52688365-2c77a700-2f7c-11e9-9a7d-9df5af210436.jpg)
-
-![jjjj](https://user-images.githubusercontent.com/46956616/52688399-5335dd80-2f7c-11e9-8c23-e71ef0902068.jpg)
-
-![nnn](https://user-images.githubusercontent.com/46956616/52688718-93499000-2f7d-11e9-99d8-517e9831bfe9.jpg)
+     
 
 
-![ddd](https://user-images.githubusercontent.com/46956616/52688822-fcc99e80-2f7d-11e9-9bf7-fa9cae42452d.jpg)
-
+![1](https://user-images.githubusercontent.com/46956616/52689668-e8d36c00-2f80-11e9-97a2-347eeb97d3ae.jpg)
 
 
 
