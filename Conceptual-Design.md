@@ -17,21 +17,32 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 ### 1.Storing
 
-![1](https://user-images.githubusercontent.com/46948960/52622266-6c348500-2ecf-11e9-9872-5d1a538fa342.PNG)
+User Interaction| System behaviour
+-|-
+-|Indicate container is empty
+Load marbles|-
+-|Processes to sorting area
+
 
 ### 2.Coding and Sensing
 
-![2](https://user-images.githubusercontent.com/46948960/52622273-722a6600-2ecf-11e9-9351-eb33e79c42b5.PNG)
+User Interaction| System Behaviour
+-|-
+-|Senses the color
+-|Verifies the color
 
 ### 3.Sorting
 
-<img width="639" alt="sd" src="https://user-images.githubusercontent.com/46956616/52623907-7f495400-2ed3-11e9-8cf2-03516034aee4.PNG">
-
+User Interaction|System Behaviour
+-|-
+-|Sorts the marbles
+-|Stores the sorted marbles
 
 ### 4.Counting
 
+User Interaction|System behaviour
+-|-
 |-|Counts the number of sorted marbles based on color|
-|-|-|
 |-|Indicates the number of sorted marbles|
 |-|Indicates the process of completion|
 |Collects the sorted marbles|-|
