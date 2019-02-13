@@ -59,6 +59,7 @@ Counting|Manual counting|LED display
 ![nnn](https://user-images.githubusercontent.com/46956616/52688718-93499000-2f7d-11e9-99d8-517e9831bfe9.jpg)
 
 
+![ddd](https://user-images.githubusercontent.com/46956616/52688822-fcc99e80-2f7d-11e9-9bf7-fa9cae42452d.jpg)
 
 
 
