@@ -50,7 +50,8 @@ Storing|Box|Shelf|Bowl|Lanes|
 Coding and Sensing| RGB color|OEM|
 Sorting|
 Counting|Manual counting|LED display
-## Minimum 4 concepts     
+
+## Conceptual Design   
 
 ### Design 1
 
