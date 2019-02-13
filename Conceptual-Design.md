@@ -52,6 +52,11 @@ Sorting|
 Counting|Manual counting|LED display
       
   
+![ttt](https://user-images.githubusercontent.com/46956616/52688365-2c77a700-2f7c-11e9-9a7d-9df5af210436.jpg)
+
+![jjjj](https://user-images.githubusercontent.com/46956616/52688399-5335dd80-2f7c-11e9-8c23-e71ef0902068.jpg)
+
+
 
 
 
