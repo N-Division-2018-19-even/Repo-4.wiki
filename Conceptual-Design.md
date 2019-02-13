@@ -46,10 +46,10 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 |Main Funtions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|
-Storing|Box|Shelf|Bowl|Lanes|
+Storing|Box|Pipe|Bowl|Lanes|
 Coding and Sensing| RGB color|OEM|
 Sorting|
-Counting|Manual counting|LED display
+Counting|Manual counting|LED display|Beep sound|
 
 ## Conceptual Design   
 
