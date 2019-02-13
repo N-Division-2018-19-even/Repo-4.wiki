@@ -50,14 +50,20 @@ Storing|Box|Shelf|Bowl|Lanes|
 Coding and Sensing| RGB color|OEM|
 Sorting|
 Counting|Manual counting|LED display
-     
+## Minimum 4 concepts     
 
+### Design 1
 
 ![1](https://user-images.githubusercontent.com/46956616/52689668-e8d36c00-2f80-11e9-97a2-347eeb97d3ae.jpg)
 
+### Design 2
 
 ![optimized-iii](https://user-images.githubusercontent.com/46956616/52689945-01905180-2f82-11e9-8aa3-9ff5520739b9.jpg)
 	
+### Design 3
+
 ![999](https://user-images.githubusercontent.com/46956616/52690065-7bc0d600-2f82-11e9-860e-8926d8195077.jpg)
+
+### Design 4
 
 ![optimized-ddd](https://user-images.githubusercontent.com/46956616/52689901-da398480-2f81-11e9-807a-41a3d060795b.jpg)
