@@ -48,7 +48,7 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 |-|-|-|-|-|
 Storing|Box|Pipe|Bowl|Lanes|
 Coding and Sensing| RGB color|OEM|
-Sorting|
+Sorting|Servo motors|
 Counting|Manual counting|LED display|Beep sound|
 
 ## Conceptual Design   
