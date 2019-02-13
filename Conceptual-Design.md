@@ -49,9 +49,9 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 |Main Funtions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|
 Storing|Box|Pipe|Bowl|Lanes|
-Coding and Sensing| RGB color|OEM senser|Chromatic aberration
-Sorting|Servo motors|Slider|
-Counting|Manual counting|LED display|Beep sound|
+Coding and Sensing| RGB color|OEM senser|Chromatic aberration|TCS34725
+Sorting|Servo motors|Slider|Robotic arm| Manual|
+Counting|Manual counting|LED display|Beep sound|Digital|
 
 ## Conceptual Design   
 
