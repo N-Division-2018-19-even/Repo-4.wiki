@@ -63,16 +63,17 @@ Counting|Manual counting|LED display|Beep sound|Digital|
 
 ![optimized-iii](https://user-images.githubusercontent.com/46956616/52689945-01905180-2f82-11e9-8aa3-9ff5520739b9.jpg)
 
-It makes use of kick mechanisms.
-Arduino Leonardo,color sensor TCS34725 and 3 servo motors are used.	
+	
 
 ### Design 3
 
 
 ![nnn](https://user-images.githubusercontent.com/46956616/52697324-3ce94b00-2f97-11e9-85a7-fef4cefee71c.jpg)
+
+
 ### Design 4
 
 ![optimized-ddd](https://user-images.githubusercontent.com/46956616/52689901-da398480-2f81-11e9-807a-41a3d060795b.jpg)
  
-It makes use of two servo motors and a color sensor.
+
 
