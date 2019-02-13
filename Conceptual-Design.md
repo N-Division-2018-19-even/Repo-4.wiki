@@ -60,7 +60,10 @@ Counting|Manual counting|LED display
 ### Design 2
 
 ![optimized-iii](https://user-images.githubusercontent.com/46956616/52689945-01905180-2f82-11e9-8aa3-9ff5520739b9.jpg)
-	
+
+It makes use of kick mechanisms.
+Arduino Leonardo,color sensor TCS34725 and 3 servo motors are used.	
+
 ### Design 3
 
 ![999](https://user-images.githubusercontent.com/46956616/52690065-7bc0d600-2f82-11e9-860e-8926d8195077.jpg)
@@ -68,3 +71,5 @@ Counting|Manual counting|LED display
 ### Design 4
 
 ![optimized-ddd](https://user-images.githubusercontent.com/46956616/52689901-da398480-2f81-11e9-807a-41a3d060795b.jpg)
+ 
+It makes use of two servo motors and a color sensor.
