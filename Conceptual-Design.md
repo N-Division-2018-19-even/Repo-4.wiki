@@ -30,9 +30,11 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 ### 4.Counting
 
-![4](https://user-images.githubusercontent.com/46948960/52622288-7c4c6480-2ecf-11e9-933c-43584bac2daf.PNG)
-
-
+|-|Counts the number of sorted marbles based on color|
+|-|-|
+|-|Indicates the number of sorted marbles|
+|-|Indicates the process of completion|
+|Collects the sorted marbles|-|
 
 
 ![](https://user-images.githubusercontent.com/46930615/52632493-bcb7dc80-2ee7-11e9-961c-6cbb1d9cf16e.PNG)
@@ -47,8 +49,8 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 |Main Funtions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|
 Storing|Box|Pipe|Bowl|Lanes|
-Coding and Sensing| RGB color|OEM|
-Sorting|Servo motors|
+Coding and Sensing| RGB color|OEM senser|Chromatic aberration
+Sorting|Servo motors|Slider|
 Counting|Manual counting|LED display|Beep sound|
 
 ## Conceptual Design   
