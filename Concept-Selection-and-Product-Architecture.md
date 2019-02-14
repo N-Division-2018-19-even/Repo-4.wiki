@@ -62,10 +62,9 @@ Design idea no.|objective|Score given|Justification|
 ## Identified Sub System List
 Sl. No|Sub System|
 -|-|
-1.|Safety|
-2.|Rugged|
-3.|Cost Efficient|
-4.|Easy to use|
+1.|Coding unit|
+2.|Sorting unit|
+3.|Dispensing unit|
 ## Interaction details
 
                                   Sub System 1
