@@ -108,3 +108,14 @@ Spatial Interaction|No|Yes|Yes|
 
 ### Explanation
        
+
+
+                           Sub System 4
+-|Sub System 1|Sub System 2|Sub System 3
+-|-|-|-|
+Energy Interaction|No|No|No|
+Data Interaction|No|No|No|
+Material Interaction|Yes|Yes|Yes|
+Spatial Interaction|No|No|Yes|
+
+### Explanation
