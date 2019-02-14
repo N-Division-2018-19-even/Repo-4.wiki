@@ -101,10 +101,10 @@ Spatial Interaction|Yes|Yes|No|
                            Sub System 3
 -|Sub System 1|Sub System 2|Sub System 4
 -|-|-|-|
-Energy Interaction|-|-|-|
-Data Interaction|-|-|-|
-Material Interaction|-|-|-|
-Spatial Interaction|-|-|-|
+Energy Interaction|No|No|No|
+Data Interaction|No|No|Yes|
+Material Interaction|Yes|Yes|Yes|
+Spatial Interaction|No|Yes|Yes|
 
 ### Explanation
        
