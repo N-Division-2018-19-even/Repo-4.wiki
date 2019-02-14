@@ -30,7 +30,8 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 **Total**|-|0|38|13|-9|
 
 ## Justifications
-The best concept selected is design 2 
+The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
+It is cost effective. It is easy to handle . It is more effective compared to other designs.
 
 ## Identified Sub System List
 Sl. No|Sub System|
