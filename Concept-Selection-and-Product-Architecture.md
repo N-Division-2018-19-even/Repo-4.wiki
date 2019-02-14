@@ -29,7 +29,7 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 **Rugged**|4|Datum|+|+|+|
 ****+Score****|-|0|37|19|4|
 ****-Score****|-|0|0|8|18|
-****Total**|-|0|37|13|-14|
+****Total**|-|0|37|-11|-14|
 
 ## Justifications
 The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
@@ -64,9 +64,11 @@ Design idea no.|objective|Score given|Justification|
 ## Identified Sub System List
 Sl. No|Sub System|
 -|-|
-1.|Coding unit|
-2.|Sorting unit|
-3.|Dispensing unit|
+1.|Sorting unit|
+2.|Coding and Sensing unit|
+3.|Sorting unit|
+4.| Counting unit|
+
 ## Interaction details
 
                                   Sub System 1
