@@ -30,7 +30,7 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 **Total**|-|0|38|13|-9|
 
 ## Justifications
-The best concept selected is 
+The best concept selected is design 2 
 
 ## Identified Sub System List
 Sl.No|Sub System|
