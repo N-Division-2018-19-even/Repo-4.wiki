@@ -66,18 +66,18 @@ Sl. No|Sub System|
 -|-|
 1.|Sorting unit|
 2.|Coding and Sensing unit|
-3.|Sorting unit|
-4.| Counting unit|
+3.|Storing unit|
+4.|Counting unit|
 
 ## Interaction details
 
                                   Sub System 1
 -|Sub System 2|Sub System 3|Sub System 4
 -|-|-|-|
-Energy Interaction|-|-|-|
-Data Interaction|-|-|-|
-Material Interaction|-|-|-|
-Spatial Interaction|-|-|-|
+Energy Interaction|Yes|No|No|
+Data Interaction|Yes|No|No|
+Material Interaction|No|Yes|Yes|
+Spatial Interaction|No|No|No|
 
 ### Explanation
      
