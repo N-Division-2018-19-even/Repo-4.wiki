@@ -49,6 +49,16 @@ Design idea no.|objective|Score given|Justification|
 -|Ease of use|10||
 -|Rugged|4||
 
+***
+
+Design idea no.|objective|Score given|Justification|
+-|-|-|-
+4|Safety|-8||
+-|Cost efficient|0||
+-|Ease of use|-10||
+-|Rugged|4||
+
+
 ## Identified Sub System List
 Sl. No|Sub System|
 -|-|
