@@ -29,10 +29,8 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 **Rugged**|4|Datum|0|+|+|
 **Total**|-|0|38|13|-9|
 
-The best concept selected is 
-
 ## Justifications
-
+The best concept selected is 
 
 ## Identified Sub System List
 Sl.No|Sub System|
