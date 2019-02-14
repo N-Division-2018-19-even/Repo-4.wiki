@@ -14,10 +14,10 @@ Below are the identified and prioritized objectives
 
 Objectives|Weightage 
 -|-
-Safety|
-Cost Efficient|
-Easy to use|
-Rugged|
+Safety|8|
+Cost Efficient|7|
+Easy to use|5|
+Rugged|4|
 
 ## PUGH Chart
 
