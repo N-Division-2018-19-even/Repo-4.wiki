@@ -27,3 +27,6 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 **Total**|-|0|38|13|-9|
 
 The best concept selected is 
+
+## Justifications
+
