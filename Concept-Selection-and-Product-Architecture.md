@@ -37,8 +37,8 @@ The best concept selected is
 ## Identified Sub System List
 Sl.No|Sub System|
 -|-|
-1.|-|
-2.|-|
-3.|-|
-4.|-|
+1.|Safety|
+2.|Rugged|
+3.|Cost Efficient|
+4.|Easy to use|
 ## Interaction details
