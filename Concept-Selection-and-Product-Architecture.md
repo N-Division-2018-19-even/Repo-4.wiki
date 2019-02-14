@@ -1,1 +1,3 @@
-# Concept Selection and Product Architecture
+# Weights assigned to prioritized objectives
+
+Below are the identified and prioritized objectives
