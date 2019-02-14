@@ -75,9 +75,9 @@ Sl. No|Sub System|
 -|Sub System 2|Sub System 3|Sub System 4
 -|-|-|-|
 Energy Interaction|Yes|No|No|
-Data Interaction|Yes|No|No|
-Material Interaction|No|Yes|Yes|
-Spatial Interaction|No|No|No|
+Data Interaction|No|No|No|
+Material Interaction|Yes|Yes|Yes|
+Spatial Interaction|Yes|No|No|
 
 ### Explanation
      
@@ -87,12 +87,12 @@ Spatial Interaction|No|No|No|
 
 
                                   Sub System 2
--|Sub System 2|Sub System 3|Sub System 4
+-|Sub System 1|Sub System 3|Sub System 4
 -|-|-|-|
-Energy Interaction|-|-|-|
-Data Interaction|-|-|-|
-Material Interaction|-|-|-|
-Spatial Interaction|-|-|-|
+Energy Interaction|Yes|No|No|
+Data Interaction|No|No|No|
+Material Interaction|Yes|Yes|Yes|
+Spatial Interaction|Yes|Yes|No|
 
 ### Explanation
 ***
