@@ -33,7 +33,7 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 The best concept selected is design 2 
 
 ## Identified Sub System List
-Sl.No|Sub System|
+Sl. No|Sub System|
 -|-|
 1.|Safety|
 2.|Rugged|
