@@ -1,3 +1,22 @@
-# Weights assigned to prioritized objectives
+##  Weights assigned to prioritized objectives
 
 Below are the identified and prioritized objectives
+
+1.Safety
+2.Cost Efficient
+3.Easy to use
+4.Rugged
+
+## Assign Weightage for the stated Objectives
+
+Objectives|Weightage 
+-|-
+Safety|
+Cost Efficient|
+Easy to use|
+Rugged|
+
+## PUGH Chart
+
+Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+-|-|-|-|-|-|
