@@ -34,7 +34,7 @@ The best concept selected is
 ## Justifications
 
 
-## Identified Sub System List-
+## Identified Sub System List
 Sl.No|Sub System|
 -|-|
 1.|-|
