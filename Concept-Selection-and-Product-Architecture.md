@@ -26,12 +26,28 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 **Safety**|8|Datum|++|-|-|
 **Cost efficient**|7|Datum|+|+|0|
 **Easy to use**|5|Datum|++|++|--|
-**Rugged**|4|Datum|0|+|+|
-**Total**|-|0|38|13|-9|
+**Rugged**|4|Datum|+|+|+|
+**Total**|-|0|37|13|-9|
 
 ## Justifications
 The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
 It is cost effective. It is easy to handle . It is more effective compared to other designs.
+
+Design idea no.|objective|Score given|Justification|
+-|-|-|-
+2|Safety|16||
+-|Cost efficient|7||
+-|Ease of use|10||
+-|Rugged|4||
+
+***
+
+Design idea no.|objective|Score given|Justification|
+-|-|-|-
+3|Safety|-8||
+-|Cost efficient|7||
+-|Ease of use|10||
+-|Rugged|4||
 
 ## Identified Sub System List
 Sl. No|Sub System|
@@ -66,3 +82,4 @@ Material Interaction|-|-|-|
 Spatial Interaction|-|-|-|
 
 ### Explanation
+***
