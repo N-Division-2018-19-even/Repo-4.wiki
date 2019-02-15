@@ -37,10 +37,10 @@ It is cost effective. It is easy to handle . It is more effective compared to ot
 
 Design idea no.|objective|Score given|Justification|
 -|-|-|-
-2|Safety|16||
--|Cost efficient|7||
--|Ease of use|10||
--|Rugged|4||
+2|Safety|16|When compared to design 1 the parts of design 2 are not easily visible and is externally covered|
+-|Cost efficient|7|Since there is no use of conveyer belt the cost is reduced|
+-|Ease of use|10|In design 1 there are chances for two marbles to get stuck but in this design only one marble can enter at a time|
+-|Rugged|4|This machine is more stable when compared to design 1 and externally strong|
 
 ***
 
