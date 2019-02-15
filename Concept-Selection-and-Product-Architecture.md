@@ -55,7 +55,7 @@ Design idea no.|objective|Score given|Justification|
 
 Design idea no.|objective|Score given|Justification|
 -|-|-|-
-4|Safety|-8||
+4|Safety|-8|This design is almost visible|
 -|Cost efficient|0||
 -|Ease of use|-10||
 -|Rugged|4||
