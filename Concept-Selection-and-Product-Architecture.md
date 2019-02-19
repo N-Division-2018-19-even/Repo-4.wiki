@@ -100,21 +100,25 @@ Electrical energy is required for storing,coding sensing and counting.Data or co
                            Sub System 3
 -|Sub System 1|Sub System 2|Sub System 4
 -|-|-|-|
-Energy Interaction|No|No|No|
-Data Interaction|No|No|Yes|
-Material Interaction|Yes|Yes|Yes|
+Energy Interaction|No|Yes|Yes|
+Data Interaction|No|Yes|Yes|
+Material Interaction|No|Yes|No|
 Spatial Interaction|No|Yes|Yes|
 
 ### Explanation
+Data on which marbles are sorted is even required for counting and storing based on color. marbles has to transferred for sorting after sensing color.
+
        
 
 
                            Sub System 4
 -|Sub System 1|Sub System 2|Sub System 3
 -|-|-|-|
-Energy Interaction|No|No|No|
-Data Interaction|No|No|No|
-Material Interaction|Yes|Yes|Yes|
+Energy Interaction|No|Yes|Yes|
+Data Interaction|No|Yes|No|
+Material Interaction|No|No|No|
 Spatial Interaction|No|No|Yes|
 
+
 ### Explanation
+Energy interaction is needed only between  2 3 and 3 subunits to sense,sort and display the number of marbles.data interaction is needed between 2 and 4 sub unit tom display total count of marbles with respected to different colors.spatial interaction will be there between 4 and 3 subunit.
