@@ -35,27 +35,27 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
 It is cost effective. It is easy to handle . It is more effective compared to other designs.
 
-Design idea no.|objective|Score given|Justification|
+Design idea no.2|objective|Score given|Justification|
 -|-|-|-
-2|Safety|16|When compared to design 1 the parts of design 2 are not easily visible and is externally covered|
+-|Safety|16|When compared to design 1 the parts of design 2 are not easily visible and is externally covered|
 -|Cost efficient|7|Since there is no use of conveyer belt the cost is reduced|
 -|Ease of use|10|In design 1 there are chances for two marbles to get stuck but in this design only one marble can enter at a time|
 -|Rugged|4|This machine is more stable when compared to design 1 and externally strong|
 
 ***
 
-Design idea no.|objective|Score given|Justification|
+Design idea no.3|objective|Score given|Justification|
 -|-|-|-
-3|Safety|-8||
+-|Safety|-8||
 -|Cost efficient|7||
 -|Ease of use|10||
 -|Rugged|4||
 
 ***
 
-Design idea no.|objective|Score given|Justification|
+Design idea no.4|objective|Score given|Justification|
 -|-|-|-
-4|Safety|-8|This design is almost visible|
+-|Safety|-8|This design is almost visible|
 -|Cost efficient|0||
 -|Ease of use|-10||
 -|Rugged|4||
@@ -81,7 +81,6 @@ Spatial Interaction|Yes|No|No|
 
 ### Explanation
      
-
 
 
 
