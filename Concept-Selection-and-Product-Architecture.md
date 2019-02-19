@@ -80,7 +80,7 @@ Material Interaction|Yes|No|No|
 Spatial Interaction|Yes|no|No|
 
 ### Explanation
-The electrical energy is required for driving the marbles from storing area to coding unit and also to transfer marbles to counting area.No data interaction is needed between storing and other three units. Marbles which are materials must be transferred to coding and sensing unit.There is a apatial interaction between storing unit and coding unit.
+The electrical energy is required for driving the marbles from storing area to coding unit and also to transfer marbles to counting area.No data interaction is needed between storing and other three units. Marbles which are materials must be transferred to coding and sensing unit.There is a spatial interaction between sorting and coding unit.
 
 
 
