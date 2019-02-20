@@ -74,9 +74,7 @@ Counting|Manual counting|LED display|Beep sound|Digital|
 
 ### Design 2
 
-	
-
-![jsuhquhs](https://user-images.githubusercontent.com/46956616/53075508-59dfca00-3513-11e9-8bab-f51072d1342b.jpg)
+![781f8569-af07-4415-958d-8c6482a5fcfe](https://user-images.githubusercontent.com/46948960/53085576-3293f780-3529-11e9-8b7f-edd5d9cdfea6.jpg)
 
 ### Design 3
 
