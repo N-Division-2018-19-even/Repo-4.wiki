@@ -67,17 +67,20 @@ Counting|Manual counting|LED display|Beep sound|Digital|
 ## Conceptual Design   
 
 ### Design 1
-![jsuhquhs](https://user-images.githubusercontent.com/46956616/53075508-59dfca00-3513-11e9-8bab-f51072d1342b.jpg)
 
-### Design 2
 ![img-20190220-wa0013](https://user-images.githubusercontent.com/46956616/53075517-6106d800-3513-11e9-80aa-0ec61de24100.jpg)
 
 
+
+### Design 2
+
+![img-20190220-wa0014 1](https://user-images.githubusercontent.com/46956616/53075523-63693200-3513-11e9-8083-58421dc0326b.jpg)
 	
 
 ### Design 3
 
-![img-20190220-wa0014 1](https://user-images.githubusercontent.com/46956616/53075523-63693200-3513-11e9-8083-58421dc0326b.jpg)
+
+![img-20190220-wa0011](https://user-images.githubusercontent.com/46956616/53075526-67954f80-3513-11e9-92c1-59f37306da33.jpg)
 
 
 
@@ -85,7 +88,5 @@ Counting|Manual counting|LED display|Beep sound|Digital|
 
 ### Design 4
 
-![img-20190220-wa0011](https://user-images.githubusercontent.com/46956616/53075526-67954f80-3513-11e9-92c1-59f37306da33.jpg)
 
-
-
+![jsuhquhs](https://user-images.githubusercontent.com/46956616/53075508-59dfca00-3513-11e9-8bab-f51072d1342b.jpg)
