@@ -35,8 +35,8 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 
 Design idea no.2|objective|Score given|Justification|
 -|-|-|-
--|Safety|16|When compared to design 1 the parts of design 2 are not easily visible and is externally covered|
--|Cost efficient|7|Since there is no use of conveyer belt the cost is reduced|
+-|Safety|16|When compared to design 1 the parts of design 2 are visible and is externally easy to know the problems|
+-|Cost efficient|7|Since there is no use of convener belt the cost is reduced|
 -|Ease of use|10|In design 1 there are chances for two marbles to get stuck but in this design only one marble can enter at a time|
 -|Rugged|4|This machine is more stable when compared to design 1 and externally strong|
 
@@ -53,7 +53,7 @@ Design idea no.3|objective|Score given|Justification|
 
 Design idea no.4|objective|Score given|Justification|
 -|-|-|-
--|Safety|-8|This design is almost visible and can be easily damaged|
+-|Safety|-8|This design is more complement compared to other designs|
 -|Cost efficient|-7|The materials are complex and are costly compared to design 1|
 -|Ease of use|-10|There are many chances for the marbles to spill and to be collected in their respective boxes|
 -|Rugged|4|It consumes more space and is not stable|
