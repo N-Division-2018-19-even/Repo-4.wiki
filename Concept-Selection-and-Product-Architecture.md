@@ -29,7 +29,7 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 **Rugged**|4|Datum|+|+|+|
 ****+Score****|-|0|37|19|4|
 ****-Score****|-|0|0|8|18|
-****Total**|-|0|37|-11|-14|
+**Total**|-|0|37|-11|-14|
 
 ## Justifications
 The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
@@ -106,7 +106,7 @@ Material Interaction|No|Yes|No|
 Spatial Interaction|No|Yes|Yes|
 
 ### Explanation
-Data on which marbles are sorted is even required for counting and storing based on color. marbles has to transferred for sorting after sensing color.
+Data on which marbles are sorted is even required for counting and storing based on color. Marbles has to transferred for sorting after sensing color.
 
        
 
