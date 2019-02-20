@@ -60,7 +60,7 @@ Design idea no.4|objective|Score given|Justification|
 
 ## Justifications
 
-The best concept selected is design 4 we fell that it is easy to design this prototype compared to other prototypes. 
+The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
 It is cost effective. It is easy to handle . It is more effective compared to other designs.
 
 ## Clustering of functions and sub-Functions
