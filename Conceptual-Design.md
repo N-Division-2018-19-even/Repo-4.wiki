@@ -80,8 +80,9 @@ Counting|Manual counting|LED display|Beep sound|Digital|
 ### Design 3
 
 
-![img-20190220-wa0011](https://user-images.githubusercontent.com/46956616/53075526-67954f80-3513-11e9-92c1-59f37306da33.jpg)
 
+
+![ii](https://user-images.githubusercontent.com/46956616/53079891-6ec15b00-351d-11e9-9931-1681b54244b4.jpg)
 
 
 
