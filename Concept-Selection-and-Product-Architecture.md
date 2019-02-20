@@ -35,16 +35,16 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 
 Design idea no.2|objective|Score given|Justification|
 -|-|-|-
--|Safety|16|When compared to design 1 the parts of design 2 are visible and is externally easy to know the problems|
--|Cost efficient|7|Since there is no use of convener belt the cost is reduced|
--|Ease of use|10|In design 1 there are chances for two marbles to get stuck but in this design only one marble can enter at a time|
+-|Safety|16|When compared to design 1 the parts of design 2 are visible and is externally easy to know the process taking place|
+-|Cost efficient|7|Since there is no use of conveyer belt the cost is reduced|
+-|Ease of use|10|In design 1 there are chances for two marbles to get stuck but in this design only one marble can enter at a time,also the process is faster compared to design 1|
 -|Rugged|4|This machine is more stable when compared to design 1 and externally strong|
 
 ***
 
 Design idea no.3|objective|Score given|Justification|
 -|-|-|-
--|Safety|8|The materials are strong and the model is stronger compared to design 1|
+-|Safety|8|The materials are strong but the process of sorting is complicated|
 -|Cost efficient|7|The cost is reduced as there is no use of conveyer belt|
 -|Ease of use|10|The marbles can be easily collected and sensed|
 -|Rugged|4|The design is externally strong and stable|
@@ -53,17 +53,17 @@ Design idea no.3|objective|Score given|Justification|
 
 Design idea no.4|objective|Score given|Justification|
 -|-|-|-
--|Safety|-8|This design is more complement compared to other designs|
+-|Safety|-8|The process of sorting is not visible and is complicated |
 -|Cost efficient|-7|The materials are complex and are costly compared to design 1|
 -|Ease of use|-10|There are many chances for the marbles to spill and to be collected in their respective boxes|
--|Rugged|4|It consumes more space and is not stable|
+-|Rugged|4|It is easy to handle and is strong|
 
 ## Selected Design 
 
 ![781f8569-af07-4415-958d-8c6482a5fcfe](https://user-images.githubusercontent.com/46948960/53085576-3293f780-3529-11e9-8b7f-edd5d9cdfea6.jpg)
 
 The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
-It is cost effective. It is easy to handle . It is more effective compared to other designs.
+It's process is faster,the process is visible to the users and is cost effective.
 
 ## Clustering of functions and sub-Functions
 
@@ -90,10 +90,11 @@ Sl. No|Sub System|
 Energy Interaction|Yes|Yes|Yes|
 Data Interaction|No|No|No|
 Material Interaction|Yes|No|No|
-Spatial Interaction|Yes|no|No|
+Spatial Interaction|Yes|no|no|
 
 ### Explanation
-The electrical energy is required for driving the marbles from storing area to coding unit and also to transfer marbles to counting area.No data interaction is needed between storing and other three units. Marbles which are materials must be transferred to coding and sensing unit.There is a spatial interaction between sorting and coding unit.
+
+The electrical energy is required for driving the marbles from storing area to coding unit and also to transfer marbles to counting area.No data interaction is needed between storing and other three units. Marbles which are materials must be transferred to coding and sensing unit.There is translational movement of marbles from storing to sorting area.
 
 
 
@@ -104,7 +105,7 @@ The electrical energy is required for driving the marbles from storing area to c
 Energy Interaction|Yes|Yes|No|
 Data Interaction|No|Yes|No|
 Material Interaction|Yes|Yes|No|
-Spatial Interaction|Yes|Yes|Yes
+Spatial Interaction|No|Yes|Yes
 
 ### Explanation
 Electrical energy is required for storing,coding sensing and counting.Data or code is required sense and sort the marbles.Marbles must be transferred from sub system 2 to 3 and 4 inorder to sort and count the number of marbles.There will be spatial interaction between sorting plane,sensors and display of number of marbles.
