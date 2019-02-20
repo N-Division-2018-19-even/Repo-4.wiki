@@ -58,7 +58,9 @@ Design idea no.4|objective|Score given|Justification|
 -|Ease of use|-10|There are many chances for the marbles to spill and to be collected in their respective boxes|
 -|Rugged|4|It consumes more space and is not stable|
 
-## Justifications
+## Selected Design 
+
+![781f8569-af07-4415-958d-8c6482a5fcfe](https://user-images.githubusercontent.com/46948960/53085576-3293f780-3529-11e9-8b7f-edd5d9cdfea6.jpg)
 
 The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
 It is cost effective. It is easy to handle . It is more effective compared to other designs.
