@@ -121,4 +121,4 @@ Spatial Interaction|No|No|Yes|
 
 
 ### Explanation
-Energy interaction is needed only between  2 3 and 3 subunits to sense,sort and display the number of marbles.data interaction is needed between 2 and 4 sub unit tom display total count of marbles with respected to different colors.spatial interaction will be there between 4 and 3 subunit.
+Energy interaction is needed only between  2 and 3 and 3 sub units to sense,sort and display the number of marbles.Data interaction is needed between 2 and 4 sub unit tom display total count of marbles with respected to different colors.Spatial interaction will be there between 4 and 3 sub unit.
