@@ -105,10 +105,10 @@ The electrical energy is required for driving the marbles from storing area to c
 Energy Interaction|Yes|Yes|No|
 Data Interaction|No|Yes|No|
 Material Interaction|Yes|Yes|No|
-Spatial Interaction|No|Yes|Yes
+Spatial Interaction|No|Yes|no
 
 ### Explanation
-Electrical energy is required for storing,coding sensing and counting.Data or code is required sense and sort the marbles.Marbles must be transferred from sub system 2 to 3 and 4 inorder to sort and count the number of marbles.There will be spatial interaction between sorting plane,sensors and display of number of marbles.
+Electrical energy is required for storing,coding sensing and counting.Data or code is required sense and sort the marbles.Marbles must be transferred from sub system 2 to 3 and 4 inorder to sort and count the number of marbles.There will be spatial interaction between sorting plane,sensors and display of number of marbles.The marbles are rotated and are placed in front of sensors for sensing.
 
 
                            Sub System 3
