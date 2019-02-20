@@ -31,9 +31,7 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 ****-Score****|-|0|0|8|25|
 **Total**|-|0|37|-17|-21|
 
-## Justifications
-The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
-It is cost effective. It is easy to handle . It is more effective compared to other designs.
+
 
 Design idea no.2|objective|Score given|Justification|
 -|-|-|-
@@ -60,18 +58,27 @@ Design idea no.4|objective|Score given|Justification|
 -|Ease of use|-10|There are many chances for the marbles to spill and to be collected in their respective boxes|
 -|Rugged|4|It consumes more space and is not stable|
 
-## Component Hierarchy
+## Justifications
 
-![capture](https://user-images.githubusercontent.com/46934086/53080342-75040700-351e-11e9-8f08-5b1d733413ce.PNG)
+The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
+It is cost effective. It is easy to handle . It is more effective compared to other designs.
 
+## Clustering of functions and sub-Functions
+
+![clustering](https://user-images.githubusercontent.com/46948960/53080724-53efe600-351f-11e9-9d07-9337f02fb7bc.PNG)
 
 ## Identified Sub System List
+
 Sl. No|Sub System|
 -|-|
 1.|Storing unit|
 2.|Coding and Sensing unit|
 3.|Sorting unit|
 4.|Counting unit|
+
+## Component Hierarchy
+
+![capture](https://user-images.githubusercontent.com/46934086/53080342-75040700-351e-11e9-8f08-5b1d733413ce.PNG)
 
 ## Interaction details
 
