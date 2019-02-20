@@ -61,6 +61,10 @@ Design idea no.4|objective|Score given|Justification|
 -|Rugged|4|It consumes more space and is not stable|
 
 
+
+![capture](https://user-images.githubusercontent.com/46934086/53080342-75040700-351e-11e9-8f08-5b1d733413ce.PNG)
+
+
 ## Identified Sub System List
 Sl. No|Sub System|
 -|-|
