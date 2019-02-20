@@ -24,12 +24,12 @@ Rugged|4|
 Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 -|-|-|-|-|-|
 **Safety**|8|Datum|++|+|-|
-**Cost efficient**|7|Datum|+|+|0|
+**Cost efficient**|7|Datum|+|+|-|
 **Easy to use**|5|Datum|++|++|--|
 **Rugged**|4|Datum|+|+|+|
 ****+Score****|-|0|37|25|4|
-****-Score****|-|0|0|8|18|
-**Total**|-|0|37|-17|-14|
+****-Score****|-|0|0|8|25|
+**Total**|-|0|37|-17|-21|
 
 ## Justifications
 The best concept selected is design 2 we fell that it is easy to design this prototype compared to other prototypes. 
@@ -46,7 +46,7 @@ Design idea no.2|objective|Score given|Justification|
 
 Design idea no.3|objective|Score given|Justification|
 -|-|-|-
--|Safety|8|The materials are strong and the model is stronger compared to design 3|
+-|Safety|8|The materials are strong and the model is stronger compared to design 1|
 -|Cost efficient|7|The cost is reduced as there is no use of conveyer belt|
 -|Ease of use|10|The marbles can be easily collected and sensed|
 -|Rugged|4|The design is externally strong and stable|
@@ -55,10 +55,10 @@ Design idea no.3|objective|Score given|Justification|
 
 Design idea no.4|objective|Score given|Justification|
 -|-|-|-
--|Safety|-8|This design is almost visible|
--|Cost efficient|0||
--|Ease of use|-10||
--|Rugged|4||
+-|Safety|-8|This design is almost visible and can be easily damaged|
+-|Cost efficient|-7|The materials are complex and are costly compared to design 1|
+-|Ease of use|-10|There are many chances for the marbles to spill and to be collected in their respective boxes|
+-|Rugged|4|It consumes more space and is not stable|
 
 
 ## Identified Sub System List
