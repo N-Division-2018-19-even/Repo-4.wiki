@@ -60,7 +60,7 @@ Design idea no.4|objective|Score given|Justification|
 -|Ease of use|-10|There are many chances for the marbles to spill and to be collected in their respective boxes|
 -|Rugged|4|It consumes more space and is not stable|
 
-
+## Component Hierarchy
 
 ![capture](https://user-images.githubusercontent.com/46934086/53080342-75040700-351e-11e9-8f08-5b1d733413ce.PNG)
 
