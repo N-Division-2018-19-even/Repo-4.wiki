@@ -67,7 +67,7 @@ It's process is faster,the process is visible to the users and is cost effective
 
 ## Clustering of functions and sub-Functions
 
-![clustering](https://user-images.githubusercontent.com/46948960/53080724-53efe600-351f-11e9-9d07-9337f02fb7bc.PNG)
+
 
 ## Identified Sub System List
 
