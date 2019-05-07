@@ -11,7 +11,6 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 1. Storing
 2. Coding and Sensing
 3. Sorting
-4. Counting
 
 ## User Interaction-System Behaviour
 
@@ -38,15 +37,6 @@ User Interaction|System Behaviour
 -|Sorts the marbles
 -|Stores the sorted marbles
 
-### 4.Counting
-
-User Interaction|System behaviour
--|-
-|-|Counts the number of sorted marbles based on color|
-|-|Indicates the number of sorted marbles|
-|-|Indicates the process of completion|
-|Collects the sorted marbles|-|
-
 
 ![](https://user-images.githubusercontent.com/46930615/52632493-bcb7dc80-2ee7-11e9-961c-6cbb1d9cf16e.PNG)
 
@@ -62,7 +52,6 @@ User Interaction|System behaviour
 Storing|Box|Pipe|Bowl|Lanes|
 Coding and Sensing| RGB color|OEM senser|Chromatic aberration|TCS34725
 Sorting|Servo motors|Slider|Robotic arm| Manual|
-Counting|Manual counting|LED display|Beep sound|Digital|
 
 ## Conceptual Design   
 
