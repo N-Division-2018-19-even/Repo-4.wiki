@@ -76,7 +76,6 @@ Sl. No|Sub System|
 1.|Storing unit|
 2.|Coding and Sensing unit|
 3.|Sorting unit|
-4.|Counting unit|
 
 ## Component Hierarchy
 
@@ -85,54 +84,41 @@ Sl. No|Sub System|
 ## Interaction details
 
                                   Sub System 1
--|Sub System 2|Sub System 3|Sub System 4
+-|Sub System 2|Sub System 3|
 -|-|-|-|
-Energy Interaction|Yes|Yes|Yes|
-Data Interaction|No|No|No|
-Material Interaction|Yes|No|No|
-Spatial Interaction|Yes|no|no|
+Energy Interaction|Yes|Yes|
+Data Interaction|No|No|
+Material Interaction|Yes|No|
+Spatial Interaction|Yes|No|
 
 ### Explanation
 
-The electrical energy is required for driving the marbles from storing area to coding unit and also to transfer marbles to counting area.No data interaction is needed between storing and other three units. Marbles which are materials must be transferred to coding and sensing unit.There is translational movement of marbles from storing to sorting area.
+The electrical energy is required for driving the marbles from storing area to coding unit.No data interaction is needed between storing and other three units. Marbles which are materials must be transferred to coding and sensing unit.There is translational movement of marbles from storing to sorting area.
 
 
 
 
                                  Sub System 2
--|Sub System 1|Sub System 3|Sub System 4
+-|Sub System 1|Sub System 3|
 -|-|-|-|
-Energy Interaction|Yes|Yes|No|
-Data Interaction|No|Yes|No|
-Material Interaction|Yes|Yes|No|
-Spatial Interaction|No|Yes|no
+Energy Interaction|Yes|Yes|
+Data Interaction|No|Yes|
+Material Interaction|Yes|Yes|
+Spatial Interaction|No|Yes|
 
 ### Explanation
 Electrical energy is required for storing,coding sensing and counting.Data or code is required sense and sort the marbles.Marbles must be transferred from sub system 2 to 3 and 4 inorder to sort and count the number of marbles.There will be spatial interaction between sorting plane,sensors and display of number of marbles.The marbles are rotated and are placed in front of sensors for sensing.
 
 
                            Sub System 3
--|Sub System 1|Sub System 2|Sub System 4
+-|Sub System 1|Sub System 2|
 -|-|-|-|
-Energy Interaction|No|Yes|Yes|
-Data Interaction|No|Yes|Yes|
-Material Interaction|No|Yes|No|
-Spatial Interaction|No|Yes|Yes|
+Energy Interaction|No|Yes|
+Data Interaction|No|Yes|
+Material Interaction|No|Yes|
+Spatial Interaction|No|Yes|
 
 ### Explanation
-Data on which marbles are sorted is even required for counting and storing based on color. Marbles has to transferred for sorting after sensing color.
+Data on which marbles are sorted is even required for storing based on color. Marbles has to transferred for sorting after sensing color.
 
-       
-
-
-                           Sub System 4
--|Sub System 1|Sub System 2|Sub System 3
--|-|-|-|
-Energy Interaction|No|Yes|Yes|
-Data Interaction|No|Yes|No|
-Material Interaction|No|No|No|
-Spatial Interaction|No|No|Yes|
-
-
-### Explanation
-Energy interaction is needed only between  2 and 3 and 3 sub units to sense,sort and display the number of marbles.Data interaction is needed between 2 and 4 sub unit tom display total count of marbles with respected to different colors.Spatial interaction will be there between 4 and 3 sub unit.
+  
