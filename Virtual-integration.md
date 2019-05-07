@@ -2,7 +2,8 @@
 
 # Flow chart
 
-![](![Subsystem](https://user-images.githubusercontent.com/46948960/57312642-9af77b80-710b-11e9-828e-1636000fa7f5.PNG))
+![Sketch (2)](https://user-images.githubusercontent.com/46948960/57314306-04c55480-710f-11e9-8de2-71d152cd5ffc.png))
+
 
 # Circuit Design
 
