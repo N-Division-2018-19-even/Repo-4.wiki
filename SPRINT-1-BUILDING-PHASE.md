@@ -8,4 +8,6 @@ The user will passes marbles and These marbles will be collected by circular foa
 ## Fabrication plan
 Foam sheet of diameter is taken and drilled,PVC pipes,Stepper motor.
 ## Built sub system
+![sprint1](https://user-images.githubusercontent.com/46934086/57293974-dbdb9a00-70e3-11e9-8ac4-9593982b59fb.PNG)
+
 
