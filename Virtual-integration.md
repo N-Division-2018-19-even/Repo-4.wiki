@@ -14,6 +14,6 @@
    2|Cups|Paper|-|4|-
    3|RGB sensor|-|-|1|-
    4|Arduino UNO|-|-|2|-
-   5|Rotars|Circular foam sheets|-|2|CUtting and filing
+   5|Rotars|Circular foam sheets|-|2|Cutting and filing
    6|Stepper motor|-|-|1|-
    7|Servo motor|-|-|1|-
