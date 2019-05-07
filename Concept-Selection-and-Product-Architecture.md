@@ -85,7 +85,7 @@ Sl. No|Sub System|
 
                                   Sub System 1
 -|Sub System 2|Sub System 3|
--|-|-|-|
+-|-|-|
 Energy Interaction|Yes|Yes|
 Data Interaction|No|No|
 Material Interaction|Yes|No|
@@ -100,7 +100,7 @@ The electrical energy is required for driving the marbles from storing area to c
 
                                  Sub System 2
 -|Sub System 1|Sub System 3|
--|-|-|-|
+-|-|-|
 Energy Interaction|Yes|Yes|
 Data Interaction|No|Yes|
 Material Interaction|Yes|Yes|
@@ -112,7 +112,7 @@ Electrical energy is required for storing,coding sensing and counting.Data or co
 
                            Sub System 3
 -|Sub System 1|Sub System 2|
--|-|-|-|
+-|-|-|
 Energy Interaction|No|Yes|
 Data Interaction|No|Yes|
 Material Interaction|No|Yes|
