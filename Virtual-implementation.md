@@ -9,7 +9,10 @@
 # Subsystem:2)Coding and sensing
    ## 3D-Model
 
-   ## Circuit diagram
+   ## Circuit Design
+
+<img width="372" alt="sp 3" src="https://user-images.githubusercontent.com/46956616/57295675-a2f1f400-70e8-11e9-9668-b70158ce3817.PNG">
+
 
 
  
