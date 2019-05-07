@@ -2,7 +2,7 @@
 
 # Flow chart
 
-# Circuit diagram
+# Circuit Desgin
 
 # Bill of material (BOM)
    Sl.No|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
