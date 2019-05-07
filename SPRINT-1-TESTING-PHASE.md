@@ -5,4 +5,3 @@ Sl.no|Functions|Planned input for the function|Test procedure for checking the f
 2|To sense marbles based on color|Using RGB sensor with Aurdino|The sensor must be able to sense as early as possible|Mrbles must be sensed|Marbles got sensed based on color and aurdino was able to send data to servo motor|Pass
 
 
-### Circuit design
