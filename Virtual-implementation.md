@@ -36,7 +36,7 @@ Sl.No|Part name|Material with which the part is made up of|Description about par
    
 Sl.No|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
    -|-|-|-|-|-
-   1|Stepper motor|-|1|-  
+   1|Stepper motor|-|-|1 
    2|Rotar|Foam sheet|10cm *10 cm|2|Cutting and filing
    3|Arduino UNO|-|-|1|-
    4|Male to female Jumper Wires|-|-|6|- 
@@ -57,7 +57,7 @@ Sl.No|Part name|Material with which the part is made up of|Description about par
 ## Bill of material (BOM)
  Sl.No|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
    -|-|-|-|-|-
-   1|Servo motor|-|1|- 
+   1|Servo motor|-|-|1 
    2|Lanes|Foam sheet|10cm *10 cm|12|Cutting and filing
    3|RGB sensor|-|-|1|-    
    2|Male to female jumper wires|-|-|7|-
