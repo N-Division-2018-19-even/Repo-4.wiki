@@ -14,7 +14,7 @@
    
 Sl.No|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
    -|-|-|-|-|-
-   1|Lanes|Foam sheet|-|3|Cutting and filing 
+   1|Lanes|Foam sheet|10 cm*5 cm|3|Cutting and filing 
    2|Cups|Paper|-|4|-
 
 # Subsystem 2
@@ -36,10 +36,11 @@ Sl.No|Part name|Material with which the part is made up of|Description about par
    
 Sl.No|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
    -|-|-|-|-|-
-   1|RGB sensir|-|-|1|-
-   2|Male to female jumper wires|-|-|7|-
+   1|Stepper motor|-|1|-  
+   2|Rotar|Foam sheet|10cm *10 cm|2|Cutting and filing
    3|Arduino UNO|-|-|1|-
-   4|Servo motor|-|1|-
+   4|Male to female Jumper Wires|-|-|6|- 
+ 
 
 # Subsystem 3 
 ## Sorting unit
@@ -56,8 +57,9 @@ Sl.No|Part name|Material with which the part is made up of|Description about par
 ## Bill of material (BOM)
  Sl.No|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
    -|-|-|-|-|-
-   1|Rotar|Foam sheet|-|2|Cutting and filing
-   2|Lanes|Foam sheet|-|12|Cutting and filing
-   3|Stepper motor|-|1|-
+   1|Servo motor|-|1|- 
+   2|Lanes|Foam sheet|10cm *10 cm|12|Cutting and filing
+   3|RGB sensor|-|-|1|-    
+   2|Male to female jumper wires|-|-|7|-
    5|Arduino UNO|-|1|-
-   6|Jumprt wires|-|
+   6|Male to Male Jumper Wires|-|-|5|-
