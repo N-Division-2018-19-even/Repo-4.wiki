@@ -1,6 +1,8 @@
 ## Program
- ![code2](https://user-images.githubusercontent.com/46948960/57347200-12aac200-716f-11e9-887b-6dbca29a0125.PNG) 
 
+![code2](https://user-images.githubusercontent.com/46948960/57347200-12aac200-716f-11e9-887b-6dbca29a0125.PNG) 
+![code 3 (2)](https://user-images.githubusercontent.com/46948960/57347483-1854d780-7170-11e9-9246-b1eb02abfea7.PNG)
+![code3](https://user-images.githubusercontent.com/46948960/57347492-1c80f500-7170-11e9-9eba-6c9d5175fe7c.PNG)
 
 ##  Interaction aspect details
 
