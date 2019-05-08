@@ -15,10 +15,13 @@
 # Bill of material (BOM)
    Sl.No|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
    -|-|-|-|-|-
-   1|Lanes|Foam sheet|-|3|Cutting and filing 
+   1|Lanes|Foam sheet|30 cm*30 cm|3|Cutting and filing 
    2|Cups|Paper|-|4|-
    3|RGB sensor|-|-|1|-
    4|Arduino UNO|-|-|2|-
    5|Rotars|Circular foam sheets|-|2|Cutting and filing
    6|Stepper motor|-|-|1|-
    7|Servo motor|-|-|1|-
+   8|2 inch clamp|aluminium|-|4|Attaching plywood|
+   9|Nuts and Bolts|-|2 mm|12|-|
+   10|Marbles|-|1.5 cm diameter|15|-|
