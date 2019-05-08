@@ -1,5 +1,7 @@
 # 3D-Model
 
+![sorting machine](https://user-images.githubusercontent.com/46948960/57344020-3b2cbf00-7163-11e9-966b-2f574fda89e1.PNG))
+
 # Flow chart
 
 ![Sketch (2)](https://user-images.githubusercontent.com/46948960/57314306-04c55480-710f-11e9-8de2-71d152cd5ffc.png))
