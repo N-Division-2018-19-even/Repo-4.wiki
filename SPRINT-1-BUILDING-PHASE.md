@@ -4,6 +4,13 @@
 
 ## Program
 ## Interaction aspects details
+
+Interaction|Storing Unit|Coding and Sensing unit|Sorting Unit|
+Data interaction|-|-|-|
+Material Interaction|-|-|-|
+Energy Interaction|-|-|-|
+Spatial Interaction|-|-|-|
+
 The user will passes marbles and These marbles will be collected by circular foam sheet.When marble comes infront of RGB sensor while rotating sensor senses the color.
 ## Fabrication plan
 Foam sheet of diameter is taken and drilled,PVC pipes,Stepper motor.
