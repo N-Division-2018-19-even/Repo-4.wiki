@@ -1,6 +1,6 @@
 ### Circuit design
 
-<img width="221" alt="sp 1" src="https://user-images.githubusercontent.com/46956616/57241805-78a02800-704f-11e9-8451-b32f6f703378.PNG">
+<img width="293" alt="Capture 2" src="https://user-images.githubusercontent.com/46956616/57357914-c58c1780-7191-11e9-9240-0187fb106761.PNG">
 
 ## Program
 
