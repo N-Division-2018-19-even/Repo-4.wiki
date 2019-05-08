@@ -26,4 +26,5 @@ Here we need to make a circular rotor having lanes in order to make way for the 
 
 
 ## Circuit Design
-<img width="340" alt="sp 2" src="https://user-images.githubusercontent.com/46956616/57295458-2fe87d80-70e8-11e9-9e33-f05632a5720c.PNG">
+<img width="477" alt="spw22" src="https://user-images.githubusercontent.com/46956616/57357538-c2445c00-7190-11e9-94ee-60ea97bd8fe2.PNG">
+
