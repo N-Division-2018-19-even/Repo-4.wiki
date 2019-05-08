@@ -1,18 +1,22 @@
 ## Program
 ##  Interaction aspect details
 
-Interaction|Storing Unit|Coding and Sensing unit|Sorting Unit|
-Data interaction|-|-|-|
-Material Interaction|-|-|-|
-Energy Interaction|-|-|-|
-Spatial Interaction|-|-|-|
+-|Sorting Unit|-
+-|-|-
+Interaction|Storing Unit|Coding and Sensing unit
+Data interaction|-|Yes
+Material Interaction|Yes|Yes
+Energy Interaction|-|-
+Spatial Interaction|-|Yes
 
-The marble after sensing passes through path provided and get sorted in the glasses.
-Sensor get interacted with servo motor and changes the path according to the color sensed. 
+When the Marble gets sensed in the sensing unit it passes through the lanes according to the color sensed and gets stored in their respective color.Here both the sensing and sorting unit are attached.Data is required to rotate the servo.Here sensor and servo works simultaneously. 
 
 ## Fabrication plan
-Foam sheets of different sizes to do the path for different colored marbles,and glasses to store sorted marbles.
+
+Here we need to make a circular rotor having lanes in order to make way for the marbles in to its respective colored lanes.So we take a 10 cm*10 cm foam sheet cut it and file it to make it round.Now we attach the foam on this rotor with the help of glue gun to make the lanes.Then we fix it to the servo.
+ 
 ## Built sub system
+
 ![IMG_20190507_171459](https://user-images.githubusercontent.com/46956616/57296956-e69a2d00-70eb-11e9-93ca-e5e9c981190f.jpg)
 
 
