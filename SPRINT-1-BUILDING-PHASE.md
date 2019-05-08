@@ -4,6 +4,7 @@
 
 ## Program
 ## Interaction aspects details
+-|-|-|-|-
 
 Interaction|Storing Unit|Coding and Sensing unit|Sorting Unit|
 Data interaction|-|-|-|
