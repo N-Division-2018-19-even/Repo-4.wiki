@@ -91,7 +91,7 @@ Design a sorting machine which should be safe, cost-efficient, easy to use and r
 
 ### Revised Problem definition
 
-Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for at least 3 hours continuously and sense 3-4 colors.The size of the machine must not exceed 50-60 cm.
+Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for at least 3 hours continuously and sense 2-3 colors.The size of the machine must not exceed 50-60 cm.
 
 ****1.4 Establish function****
 
@@ -103,5 +103,5 @@ Design a sorting machine which is safe, cost-efficient, easy to use and rugged i
 
 ### Revised Problem definition
 
-Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for at least 3 hours continuously and sense 3-4 colors.The size of the machine should be around 50-60 cm. After segregation it should be able to store them. 
+Design a sorting machine which is safe, cost-efficient, easy to use and rugged in nature.The size of the marble should be around 2 to 3 cm in diameter.The machine should be able to work for at least 3 hours continuously and sense 2-3 colors.The size of the machine should be around 50-60 cm. After segregation it should be able to store them. 
 
