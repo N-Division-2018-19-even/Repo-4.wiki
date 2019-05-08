@@ -52,6 +52,11 @@ Sl.No|Part name|Material with which the part is made up of|Description about par
 ## Flowchart
  
 ![S3](https://user-images.githubusercontent.com/46948960/57311808-fa548c00-7109-11e9-94b1-80e1ef023c38.PNG)
+
+
+
+## Circuit Design
+<img width="340" alt="sp 2" src="https://user-images.githubusercontent.com/46956616/57295458-2fe87d80-70e8-11e9-9e33-f05632a5720c.PNG">
    
    
 ## Bill of material (BOM)
